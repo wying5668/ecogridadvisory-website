@@ -55,12 +55,23 @@
     const interest = document.querySelector('#interest');
     const brief = document.querySelector('#brief');
     const form = document.querySelector('#enquiry');
+    const stage = document.getElementById('stage');
+    const guide = document.getElementById('brief-guide');
+    const defaultHint = guide.textContent;
+    function updateHint() {
+        const choice = [...document.querySelectorAll('.choose')].find(link => link.dataset.topic === interest.value);
+        guide.textContent = choice ? choice.closest('dialog').querySelector('.hint').textContent :
+            interest.value === 'Technical due diligence' ? 'Include the asset type, investment stage and decision deadline. Leave out confidential details.' : defaultHint;
+    }
+    interest.addEventListener('change', updateHint);
+    window.addEventListener('pageshow', updateHint);
     const address = 'info@ecogridadvisory.com.au';
     const subject = () => 'Project enquiry | ' + interest.value;
     function message() {
         return ['Hello EcoGrid Advisory,', '',
-            'I would like to discuss ' + (interest.value === 'General enquiry' ? 'a project' : interest.value) + '.',
-            '', brief.value.trim() || 'Project location:\nCapacity:\nProject stage:\nConnection question:', '', 'Kind regards,', ''].join('\n');
+            'I would like to discuss ' + (interest.value === 'General enquiry' ? 'a project' : interest.value.startsWith('BESS') ? interest.value : interest.value.toLowerCase()) + '.',
+            ...(stage.value ? ['', 'Project stage: ' + stage.value] : []),
+            '', brief.value.trim() || 'Project location:\nCapacity:\nConnection question:', '', 'Kind regards,', ''].join('\n');
     }
     form.addEventListener('submit', event => {
         event.preventDefault();
@@ -84,6 +95,7 @@
         });
         popup.querySelector('.choose').addEventListener('click', event => {
             interest.value = event.currentTarget.dataset.topic;
+            updateHint();
             popup.close();
             document.getElementById('copied-brief').textContent = '';
             window.requestAnimationFrame(() => brief.focus({ preventScroll: true }));

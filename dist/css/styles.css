@@ -388,6 +388,34 @@ h2, h3 {
   padding-top: clamp(58px, 5vw, 88px);
 }
 
+.services-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  -moz-column-gap: 16px;
+       column-gap: 16px;
+}
+
+.download {
+  align-self: end;
+  gap: 9px;
+  padding: 0 2px;
+}
+
+.download span {
+  font-size: 0.68rem;
+  padding: 2px 5px;
+  border: 1px solid #b9d4d2;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+
+.download:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .cards, .steps {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -663,6 +691,12 @@ details p {
 
 .contact h2 {
   max-width: 500px;
+}
+
+#brief-guide {
+  margin: -2px 0 10px;
+  font-size: 0.925rem;
+  line-height: 1.5;
 }
 
 .address {
@@ -1008,6 +1042,18 @@ footer .brand img {
   }
   .cards, .steps {
     margin-top: 25px;
+  }
+  .services-head {
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .download {
+    align-self: start;
+    font-size: 0.9rem;
+  }
+  .services .cards {
+    margin-top: 13px;
   }
   .card {
     flex-direction: column;

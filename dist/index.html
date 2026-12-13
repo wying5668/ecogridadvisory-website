@@ -22,6 +22,17 @@
         <script type="application/ld+json">
             { "@context": "https://schema.org", "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/", "email": "info@ecogridadvisory.com.au", "logo": "https://www.ecogridadvisory.com.au/assets/site/mark.svg", "address": { "@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "VIC", "addressCountry": "AU" } }
         </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "item": { "@type": "Service", "name": "Grid connection strategy", "description": "Compare connection options, prepare an application or respond to technical questions from the network.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 2, "item": { "@type": "Service", "name": "BESS & renewables", "description": "Assess how battery storage, wind, solar and hybrid plants will perform under the proposed network conditions.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 3, "item": { "@type": "Service", "name": "Large load connections", "description": "Plan how to connect data centres, hydrogen production and industrial loads as demand grows.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } }
+                ]
+            }
+        </script>
         <script src="js/scripts.js" defer></script>
     </head>
     <body id="top">
@@ -77,7 +88,14 @@
             <section class="section services" id="services" aria-labelledby="services-title">
                 <div class="wrap">
                     <div class="eyebrow">Services</div>
-                    <h2 id="services-title">How we can help</h2>
+                    <div class="services-head">
+                        <h2 id="services-title">How we can help</h2>
+                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf" download aria-label="Download our capability statement (PDF, 350 KB)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>
+                            Capability statement
+                            <span>PDF</span>
+                        </a>
+                    </div>
                     <div class="cards">
                         <article class="card">
                             <div class="scene"><img src="assets/site/substation.webp" width="925" height="376" loading="lazy" alt="" /></div>
@@ -247,7 +265,7 @@
                     <div>
                         <div class="eyebrow">Get in touch</div>
                         <h2 id="contact-title">Tell us about your project</h2>
-                        <p>Include your site location, proposed capacity and the connection question you’d like us to look at.</p>
+                        <p>What decision are you facing, and when do you need an answer? Send a short brief or email us directly.</p>
                         <div class="address">
                             <a class="mail" href="mailto:info@ecogridadvisory.com.au">info@ecogridadvisory.com.au</a>
                             <button class="copy-email" type="button" aria-label="Copy email address" title="Copy email address" hidden>
@@ -268,11 +286,23 @@
                             <option>Large load connections</option>
                             <option>Technical due diligence</option>
                         </select>
+                        <label for="stage">Project stage</label>
+                        <select id="stage">
+                            <option value="">Select a stage (optional)</option>
+                            <option>Site selection or feasibility</option>
+                            <option>Connection enquiry</option>
+                            <option>Application or GPS negotiation</option>
+                            <option>Design or model submission</option>
+                            <option>Commissioning or validation</option>
+                            <option>Operating plant</option>
+                            <option>Acquisition or investment review</option>
+                        </select>
                         <label for="brief">
                             Project details
                             <span>(optional)</span>
                         </label>
-                        <textarea id="brief" rows="3" maxlength="900" placeholder="Location, capacity, project stage and questions…"></textarea>
+                        <p id="brief-guide">Include the site, proposed capacity and your main question.</p>
+                        <textarea id="brief" rows="3" maxlength="900" aria-describedby="brief-guide" placeholder="Tell us what you need to decide…"></textarea>
                         <div class="actions">
                             <button class="btn mint" type="submit">
                                 Open email draft

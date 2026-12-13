@@ -93,6 +93,10 @@ h2, h3 { text-wrap: balance; }
 .hero .text-link:hover, .contact .text-link:hover, .mail:hover { color: var(--mint); }
 
 .services { padding-top: clamp(58px,5vw,88px); }
+.services-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; column-gap: 16px; }
+.download { align-self: end; gap: 9px; padding: 0 2px; }
+.download span { font-size: .68rem; padding: 2px 5px; border: 1px solid #b9d4d2; border-radius: 4px; letter-spacing: .04em; }
+.download:hover { text-decoration: underline; text-underline-offset: 4px; }
 .cards, .steps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(18px,1.85vw,30px); }
 .cards { margin-top: 34px; }
 .card { display: flex; flex-direction: column; position: relative; border: 1px solid var(--edge); border-radius: 13px; overflow: hidden; transition: box-shadow .24s, border-color .24s; }
@@ -145,6 +149,7 @@ details p { padding: 0 22px 23px 0; font-size: .975rem; }
 .about p + p { margin-top: 16px; }
 .about a { margin-top: 15px; }
 .contact h2 { max-width: 500px; }
+#brief-guide { margin: -2px 0 10px; font-size: .925rem; line-height: 1.5; }
 .address { display: flex; flex-wrap: wrap; align-items: center; margin-top: 24px; gap: 8px; }
 .mail { overflow-wrap: anywhere; font-size: clamp(1rem,1.6vw,1.25rem); font-weight: 680; border-bottom: 1px solid #82c3bb; }
 .copy-email { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 6px; color: var(--mint); }
@@ -235,6 +240,9 @@ footer .brand img { width: 36px; height: 36px; }
     .section { padding: 52px 0; }
     h2 { font-size: clamp(2rem, 7vw, 2.55rem); }
     .cards, .steps { margin-top: 25px; }
+    .services-head { align-items: start; flex-direction: column; gap: 8px; }
+    .download { align-self: start; font-size: .9rem; }
+    .services .cards { margin-top: 13px; }
     .card { flex-direction: column; }
     .card .scene { width: 100%; }
     .card img { height: auto; aspect-ratio: 2.22; }

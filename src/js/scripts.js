@@ -83,6 +83,15 @@
     });
     form.hidden = false;
 
+    // A direct enquiry link can be aligned before the deferred form expands.
+    if (location.hash === '#contact' && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') {
+        window.addEventListener('load', () => {
+            if (location.hash === '#contact') {
+                document.getElementById('contact').scrollIntoView({ block: 'start', behavior: 'instant' });
+            }
+        }, { once: true });
+    }
+
     for (const link of document.querySelectorAll('.more')) {
         const popup = document.getElementById(link.dataset.service);
         if (typeof popup.showModal !== 'function') continue;

@@ -1,312 +1,306 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EcoGrid Advisory – Power System & Grid Connection Specialists</title>
-    <style>
-        /* Reset and basic styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            color: #333;
-            line-height: 1.6;
-        }
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-        /* Navigation */
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #003366;
-            padding: 1rem 2rem;
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 1000;
-        }
-        .navbar .brand {
-            font-weight: bold;
-            font-size: 1.2rem;
-            color: #ffffff;
-        }
-        .navbar ul {
-            list-style: none;
-            display: flex;
-        }
-        .navbar li + li {
-            margin-left: 1.5rem;
-        }
-        .navbar a {
-            color: #ffffff;
-            font-weight: 500;
-        }
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, #004080, #0077b6);
-            color: #ffffff;
-            padding: 8rem 2rem 6rem;
-            text-align: center;
-            margin-top: 64px; /* offset for fixed nav */
-        }
-        .hero h1 {
-            font-size: 2.4rem;
-            margin-bottom: 1rem;
-            font-weight: bold;
-        }
-        .hero p {
-            font-size: 1.1rem;
-            max-width: 700px;
-            margin: 0 auto 2rem;
-        }
-        .hero .btn {
-            display: inline-block;
-            padding: 0.8rem 1.6rem;
-            border-radius: 4px;
-            background: #00aaff;
-            color: #ffffff;
-            font-weight: bold;
-            transition: background 0.2s;
-        }
-        .hero .btn:hover {
-            background: #0088cc;
-        }
-        /* Sections */
-        .section {
-            padding: 4rem 2rem;
-        }
-        .section-title {
-            font-size: 2rem;
-            margin-bottom: 0.5rem;
-            text-align: center;
-            font-weight: bold;
-        }
-        .section-subtitle {
-            font-size: 1rem;
-            margin-bottom: 2rem;
-            text-align: center;
-            color: #555;
-        }
-        /* Services */
-        .service-list {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 2rem;
-        }
-        .service {
-            background: #ffffff;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-            padding: 2rem;
-            text-align: center;
-            flex: 1 1 260px;
-            max-width: 320px;
-        }
-        .service .icon-circle {
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            background: #0077b6;
-            color: #ffffff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            font-weight: bold;
-            margin: 0 auto 1rem;
-        }
-        /* About */
-        .about-wrapper {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 2rem;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .about-text {
-            flex: 1 1 300px;
-        }
-        .about-image {
-            flex: 1 1 300px;
-            text-align: center;
-        }
-        .about-image svg {
-            width: 100%;
-            max-width: 400px;
-            height: auto;
-        }
-        /* Contact */
-        .contact-card {
-            background: #ffffff;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-            padding: 2rem;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        .contact-item {
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-        }
-        .contact-item strong {
-            margin-right: 0.5rem;
-        }
-        /* Footer */
-        .footer {
-            background: #003366;
-            color: #ffffff;
-            padding: 1rem;
-            text-align: center;
-            font-size: 0.9rem;
-        }
-        /* Responsive */
-        @media (max-width: 768px) {
-            .navbar {
-                flex-wrap: wrap;
-            }
-            .navbar ul {
-                margin-top: 0.5rem;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-            .navbar li {
-                margin-left: 0;
-                margin-right: 1rem;
-            }
-            .hero h1 {
-                font-size: 2rem;
-            }
-            .service {
-                flex: 1 1 100%;
-                max-width: none;
-            }
-            .about-wrapper {
-                flex-direction: column;
-            }
-        }
-    </style>
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="brand">
-            <img src="assets/img/logos/logo.png" alt="EcoGrid Advisory" style="height:40px;">
-        </div>
-        <ul>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero">
-        <h1>Power System &amp; Grid Connection Advisory</h1>
-        <p>
-            Enabling BESS, Renewable &amp; Large Load Connections in the National Electricity Market (NEM)
-        </p>
-        <a href="#contact" class="btn">Discuss Your Project</a>
-    </header>
-
-    <!-- Services Section -->
-    <section id="services" class="section">
-        <div class="section-title">Services</div>
-        <div class="section-subtitle">
-            Specialised advisory for grid‑scale energy projects in Australia’s National Electricity Market.
-        </div>
-        <div class="service-list">
-            <div class="service">
-                <div class="icon-circle">1</div>
-                <h3>Grid Connection Strategy</h3>
-                <p>
-                    End‑to‑end support for connection applications, GPS negotiations and regulatory engagement with AEMO and
-                    Network Service Providers.
-                </p>
+<html lang="en-AU">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>EcoGrid Advisory | Grid Connection & Power System Advice</title>
+        <meta name="description" content="Melbourne-based power system advisory for battery storage, renewable energy and large load connections in Australia’s National Electricity Market." />
+        <meta name="theme-color" content="#082f3e" />
+        <link rel="canonical" href="https://www.ecogridadvisory.com.au/" />
+        <link rel="icon" href="assets/site/mark.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="css/styles.css" />
+        <meta property="og:site_name" content="EcoGrid Advisory" />
+        <meta property="og:locale" content="en_AU" />
+        <meta property="og:title" content="Grid connection &amp; power system advice | EcoGrid Advisory" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.ecogridadvisory.com.au/" />
+        <meta property="og:description" content="Independent technical advice for battery storage, renewable energy and large load projects in Australia’s National Electricity Market." />
+        <meta property="og:image" content="https://www.ecogridadvisory.com.au/assets/site/social.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">
+            { "@context": "https://schema.org", "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/", "email": "info@ecogridadvisory.com.au", "logo": "https://www.ecogridadvisory.com.au/assets/site/mark.svg", "address": { "@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "VIC", "addressCountry": "AU" } }
+        </script>
+        <script src="js/scripts.js" defer></script>
+    </head>
+    <body id="top">
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-head">
+            <div class="wrap bar">
+                <a class="brand" href="#top" aria-label="EcoGrid Advisory home">
+                    <img src="assets/site/mark.svg" width="42" height="42" alt="" />
+                    <span>
+                        EcoGrid
+                        <span>Advisory</span>
+                    </span>
+                </a>
+                <nav id="nav" aria-label="Main navigation">
+                    <a href="#services">Services</a>
+                    <a href="#capabilities">Expertise</a>
+                    <a href="#approach">Approach</a>
+                    <a href="#why">About</a>
+                    <a class="mobile-contact" href="#contact">Get in touch</a>
+                </nav>
+                <a class="btn dark head-contact" href="#contact">
+                    Get in touch
+                    <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                </a>
+                <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation" hidden>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <div class="service">
-                <div class="icon-circle">2</div>
-                <h3>BESS &amp; Inverter‑Based Resources</h3>
-                <p>
-                    Expertise in system strength, EMT studies and stability performance for large‑scale battery and renewable
-                    energy projects.
-                </p>
+        </header>
+        <main id="main">
+            <section class="hero" aria-labelledby="hero-title">
+                <img class="landscape" src="assets/site/grid.webp" width="1983" height="793" fetchpriority="high" alt="" />
+                <div class="wrap">
+                    <div class="eyebrow">Australian National Electricity Market</div>
+                    <h1 id="hero-title">
+                        <span>Grid connection &amp;</span>
+                        <span>power system advice</span>
+                    </h1>
+                    <p>We help developers, investors and large energy users connect battery storage, renewables and industrial projects to the grid.</p>
+                    <div class="actions">
+                        <a class="btn mint" href="#contact">
+                            Discuss your project
+                            <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                        <a class="text-link" href="#services">
+                            Explore services
+                            <svg class="arrow down" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="section services" id="services" aria-labelledby="services-title">
+                <div class="wrap">
+                    <div class="eyebrow">Services</div>
+                    <h2 id="services-title">How we can help</h2>
+                    <div class="cards">
+                        <article class="card">
+                            <div class="scene"><img src="assets/site/substation.webp" width="925" height="376" loading="lazy" alt="" /></div>
+                            <div class="card-body">
+                                <h3>Grid connection strategy</h3>
+                                <p>Compare connection options, prepare an application or respond to technical questions from the network.</p>
+                                <a class="text-link more" href="#contact" data-service="substation" aria-label="View service: Grid connection strategy">
+                                    View service
+                                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </article>
+                        <dialog id="substation" aria-labelledby="substation-title">
+                            <div class="dialog-inner">
+                                <button class="close" type="button" aria-label="Close service details"></button>
+                                <div class="eyebrow">Grid connection strategy</div>
+                                <h3 id="substation-title">Which connection option should we take forward?</h3>
+                                <p>We review your site, proposed capacity and network correspondence to identify what could affect cost, timing or access to the grid.</p>
+                                <h4>What we can provide</h4>
+                                <ul>
+                                    <li>A comparison of connection points, constraints and study requirements</li>
+                                    <li>A position on proposed access standards and evidence still needed</li>
+                                    <li>A prioritised list of questions for the network service provider and AEMO</li>
+                                </ul>
+                                <p class="hint">For an initial discussion, share the site location, project size and any connection enquiry response.</p>
+                                <a class="btn dark choose" href="#contact" data-topic="Grid connection strategy">
+                                    Discuss your project
+                                    <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </dialog>
+                        <article class="card">
+                            <div class="scene"><img src="assets/site/storage.webp" width="925" height="376" loading="lazy" alt="" /></div>
+                            <div class="card-body">
+                                <h3>BESS &amp; renewables</h3>
+                                <p>Assess how battery storage, wind, solar and hybrid plants will perform under the proposed network conditions.</p>
+                                <a class="text-link more" href="#contact" data-service="storage" aria-label="View service: BESS &amp; renewables">
+                                    View service
+                                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </article>
+                        <dialog id="storage" aria-labelledby="storage-title">
+                            <div class="dialog-inner">
+                                <button class="close" type="button" aria-label="Close service details"></button>
+                                <div class="eyebrow">BESS &amp; renewables</div>
+                                <h3 id="storage-title">Will the plant meet its performance standards?</h3>
+                                <p>We examine how the inverter controls, plant model and network conditions affect performance. We help developers test assumptions before committing to equipment or a design.</p>
+                                <h4>What we can provide</h4>
+                                <ul>
+                                    <li>Review of system strength, stability and grid-forming controls</li>
+                                    <li>A study scope for testing plant and network interactions</li>
+                                    <li>Model and results review against generator performance standards</li>
+                                </ul>
+                                <p class="hint">Include the technology, MW and MWh where applicable, proposed connection point and study stage.</p>
+                                <a class="btn dark choose" href="#contact" data-topic="BESS &amp; renewables">
+                                    Discuss your project
+                                    <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </dialog>
+                        <article class="card">
+                            <div class="scene"><img src="assets/site/demand.webp" width="925" height="376" loading="lazy" alt="" /></div>
+                            <div class="card-body">
+                                <h3>Large load connections</h3>
+                                <p>Plan how to connect data centres, hydrogen production and industrial loads as demand grows.</p>
+                                <a class="text-link more" href="#contact" data-service="demand" aria-label="View service: Large load connections">
+                                    View service
+                                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </article>
+                        <dialog id="demand" aria-labelledby="demand-title">
+                            <div class="dialog-inner">
+                                <button class="close" type="button" aria-label="Close service details"></button>
+                                <div class="eyebrow">Large load connections</div>
+                                <h3 id="demand-title">How much demand can the site connect, and when?</h3>
+                                <p>We compare the load profile and planned expansion with network information to identify likely constraints and the studies needed to confirm supply.</p>
+                                <h4>What we can provide</h4>
+                                <ul>
+                                    <li>An assessment of supply options and staged demand growth</li>
+                                    <li>A review of voltage, harmonics and network impact risks</li>
+                                    <li>Options for managing constraints through staging or flexible demand</li>
+                                </ul>
+                                <p class="hint">Include the site, initial and ultimate demand in MW, expected load profile and target energisation date.</p>
+                                <a class="btn dark choose" href="#contact" data-topic="Large load connections">
+                                    Discuss your project
+                                    <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </dialog>
+                    </div>
+                </div>
+            </section>
+            <section class="section expertise" id="capabilities" aria-labelledby="expertise-title">
+                <div class="wrap split" id="expertise">
+                    <div>
+                        <div class="eyebrow">Technical expertise</div>
+                        <h2 id="expertise-title">Power system studies &amp; review</h2>
+                        <p>We help you scope the studies needed at each stage, from the first connection enquiry through R1 model submission and R2 validation.</p>
+                    </div>
+                    <div class="topics">
+                        <details open>
+                            <summary>Connection applications &amp; performance standards</summary>
+                            <p>We review connection enquiries, proposed generator performance standards (GPS) and supporting studies. We identify the evidence needed to address questions from network service providers and the Australian Energy Market Operator (AEMO).</p>
+                        </details>
+                        <details>
+                            <summary>System strength &amp; stability</summary>
+                            <p>We assess the network conditions that matter for inverter performance, including weak grid conditions, fault recovery and interactions between nearby plants. We help compare mitigation options and specify the studies needed to test them.</p>
+                        </details>
+                        <details>
+                            <summary>Power system models &amp; EMT studies</summary>
+                            <p>We review PSCAD, PSS®E and PowerFactory models and compare RMS and electromagnetic transient (EMT) study results. We check whether the models support the proposed operating limits and flag differences for the equipment supplier.</p>
+                        </details>
+                        <details>
+                            <summary>Power quality &amp; network impact</summary>
+                            <p>We review voltage changes, harmonics and network constraints under different operating conditions. We identify where a change in plant design or operating strategy warrants further study.</p>
+                        </details>
+                        <details>
+                            <summary>Technical due diligence</summary>
+                            <p>For acquisitions and investment decisions, we review connection agreements, study results and outstanding approvals. We distinguish risks that may change cost or timing from matters that can be addressed during design and commissioning.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+            <section class="section approach" id="approach" aria-labelledby="approach-title">
+                <div class="wrap">
+                    <div class="eyebrow">Our approach</div>
+                    <h2 id="approach-title">Working with EcoGrid</h2>
+                    <ol class="steps">
+                        <li>
+                            <span aria-hidden="true">01</span>
+                            <h3>Define the decision</h3>
+                            <p>Tell us what you need to decide, the deadlines you face and the information you already have. We agree the scope and deliverables with you.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">02</span>
+                            <h3>Test the assumptions</h3>
+                            <p>We check the network data, models and study results that affect your decision, then compare practical alternatives.</p>
+                        </li>
+                        <li>
+                            <span aria-hidden="true">03</span>
+                            <h3>Agree the next steps</h3>
+                            <p>You receive a recommendation, the technical basis for it and a list of actions to take to your network provider, supplier or investment team.</p>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+            <section class="section about" id="why" aria-labelledby="about-title">
+                <div class="wrap split" id="about">
+                    <div>
+                        <div class="eyebrow">About EcoGrid</div>
+                        <h2 id="about-title">Independent advice, based in Melbourne.</h2>
+                    </div>
+                    <div>
+                        <p>EcoGrid Advisory is a specialist power system consultancy working across Australia’s National Electricity Market (NEM).</p>
+                        <p>We work with project developers, investors and engineering teams to assess connection risks and prepare for technical discussions with networks, AEMO and equipment suppliers.</p>
+                        <a class="text-link" href="#contact">
+                            Talk to EcoGrid
+                            <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="section contact" id="contact" aria-labelledby="contact-title">
+                <div class="wrap split">
+                    <div>
+                        <div class="eyebrow">Get in touch</div>
+                        <h2 id="contact-title">Tell us about your project</h2>
+                        <p>Include your site location, proposed capacity and the connection question you’d like us to look at.</p>
+                        <div class="address">
+                            <a class="mail" href="mailto:info@ecogridadvisory.com.au">info@ecogridadvisory.com.au</a>
+                            <button class="copy-email" type="button" aria-label="Copy email address" title="Copy email address" hidden>
+                                <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true">
+                                    <rect x="8" y="8" width="13" height="13" rx="2"></rect>
+                                    <path d="M15 5V4a2 2 0 00-2-2H4a2 2 0 00-2 2v9a2 2 0 002 2h1"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="status" role="status" id="copied-email"></div>
+                    </div>
+                    <form id="enquiry" hidden>
+                        <label for="interest">What can we help with?</label>
+                        <select id="interest">
+                            <option>General enquiry</option>
+                            <option>Grid connection strategy</option>
+                            <option>BESS &amp; renewables</option>
+                            <option>Large load connections</option>
+                            <option>Technical due diligence</option>
+                        </select>
+                        <label for="brief">
+                            Project details
+                            <span>(optional)</span>
+                        </label>
+                        <textarea id="brief" rows="3" maxlength="900" placeholder="Location, capacity, project stage and questions…"></textarea>
+                        <div class="actions">
+                            <button class="btn mint" type="submit">
+                                Open email draft
+                                <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </button>
+                            <button class="copy-brief text-link" type="button">Copy enquiry</button>
+                        </div>
+                        <p class="disclosure">Review and send the draft in your email app. This site doesn’t store or send your details.</p>
+                        <div class="status" role="status" id="copied-brief"></div>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap bar">
+                <a class="brand" href="#top" aria-label="EcoGrid Advisory home">
+                    <img src="assets/site/mark.svg" width="42" height="42" alt="" />
+                    <span>
+                        EcoGrid
+                        <span>Advisory</span>
+                    </span>
+                </a>
+                <small>© EcoGrid Advisory · Melbourne, Victoria, Australia</small>
+                <a class="text-link" href="#top">
+                    Back to top
+                    <svg class="arrow up" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                </a>
             </div>
-            <div class="service">
-                <div class="icon-circle">3</div>
-                <h3>Large Load &amp; Industrial Connections</h3>
-                <p>
-                    Advisory services for data centres, hydrogen plants and industrial loads, including system impact
-                    assessments and connection risk mitigation.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="section-title">About Us</div>
-        <div class="section-subtitle">
-            Trusted expertise from feasibility to commissioning
-        </div>
-        <div class="about-wrapper">
-            <div class="about-text">
-                <p>
-                    EcoGrid Advisory is led by a principal power system engineer with extensive experience in grid connection and
-                    power systems analysis across the Australian National Electricity Market. With a proven track record at
-                    ElectraNet and involvement in CIGRE working groups, we provide credible, independent advice to help
-                    developers navigate complex connection processes and technical requirements.
-                </p>
-                <p>
-                    From feasibility studies through to commissioning, we act as your trusted partner, ensuring that your
-                    project meets regulatory standards, optimises performance and minimises risk.
-                </p>
-            </div>
-            <div class="about-image">
-                <!-- Simple SVG illustration representing energy and grids -->
-                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="#0077b6">
-                    <path d="M256 48c114.9 0 208 93.1 208 208s-93.1 208-208 208S48 370.9 48 256 141.1 48 256 48zm0-32C119 16 16 119 16 256s103 240 240 240 240-103 240-240S393 16 256 16zm-16 112v112h-80v64h80v112h64V304h80v-64h-80V128h-64z"/>
-                </svg>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section" style="background:#f5f5f5;">
-        <div class="section-title">Contact Us</div>
-        <div class="section-subtitle">
-            Ready to discuss your project? Get in touch to learn how EcoGrid Advisory can assist with your grid connection
-            and power system needs.
-        </div>
-        <div class="contact-card">
-            <div class="contact-item"><strong>Email:</strong><a href="mailto:info@ecogridadvisory.com.au"> info@ecogridadvisory.com.au</a></div>
-            <div class="contact-item"><strong>Phone:</strong> +61 4XX XXX XXX</div>
-            <div class="contact-item"><strong>Location:</strong> Melbourne, VIC, Australia</div>
-            <p style="margin-top:1rem;">
-                Alternatively, please send us a message using your preferred email client and we'll respond promptly to discuss your project.
-            </p>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; <span id="year"></span> EcoGrid Advisory. All rights reserved.</p>
-        <p class="small">Designed for the evolving Australian energy landscape.</p>
-    </footer>
-
-    <script>
-        // Update year
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-</body>
+        </footer>
+    </body>
 </html>

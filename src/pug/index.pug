@@ -1,187 +1,148 @@
+include includes/advisory.pug
 doctype html
-html(lang='en')
+html(lang="en-AU")
     head
-        meta(charset='utf-8')
-        meta(name='viewport', content='width=device-width, initial-scale=1, shrink-to-fit=no')
-        meta(name='description', content='EcoGrid Advisory provides specialist power system, grid connection, BESS, renewable generation and large load advisory services across the Australian National Electricity Market.')
-        meta(name='author', content='EcoGrid Advisory')
-        title EcoGrid Advisory | Power System & Grid Connection Specialists
-
-        link(rel='icon', type='image/x-icon', href='assets/favicon.ico')
-        script(src='https://use.fontawesome.com/releases/v6.3.0/js/all.js', crossorigin='anonymous')
-        link(href='https://fonts.googleapis.com/css?family=Montserrat:400,700', rel='stylesheet', type='text/css')
-        link(href='https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700', rel='stylesheet', type='text/css')
-        link(href='css/styles.css', rel='stylesheet')
-
-    body#page-top
-        nav#mainNav.navbar.navbar-expand-lg.navbar-dark.fixed-top
-            .container
-                a.navbar-brand(href='#page-top') EcoGrid Advisory
-                button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive', aria-controls='navbarResponsive', aria-expanded='false', aria-label='Toggle navigation')
-                    | Menu
-                    i.fas.fa-bars.ms-1
-                #navbarResponsive.collapse.navbar-collapse
-                    ul.navbar-nav.text-uppercase.ms-auto.py-4.py-lg-0
-                        li.nav-item
-                            a.nav-link(href='#services') Services
-                        li.nav-item
-                            a.nav-link(href='#expertise') Expertise
-                        li.nav-item
-                            a.nav-link(href='#about') About
-                        li.nav-item
-                            a.nav-link(href='#contact') Contact
-
-        header.masthead
-            .container
-                .masthead-subheading Power System & Grid Connection Advisory
-                .masthead-heading.text-uppercase Enabling complex energy connections in the NEM
-                a.btn.btn-primary.btn-xl.text-uppercase(href='#contact') Discuss Your Project
-
-        section#services.page-section
-            .container
-                .text-center
-                    h2.section-heading.text-uppercase Services
-                    h3.section-subheading.text-muted Specialist technical and regulatory advisory for developers, OEMs, investors and energy users.
-
-                .row.text-center
-                    .col-md-4
-                        span.fa-stack.fa-4x
-                            i.fas.fa-circle.fa-stack-2x.text-primary
-                            i.fas.fa-plug.fa-stack-1x.fa-inverse
-                        h4.my-3 Grid Connection Strategy
-                        p.text-muted
-                            | Connection application support, GPS negotiation, access standard review, risk identification, NSP/AEMO engagement and technical strategy from feasibility through to commissioning.
-
-                    .col-md-4
-                        span.fa-stack.fa-4x
-                            i.fas.fa-circle.fa-stack-2x.text-primary
-                            i.fas.fa-battery-full.fa-stack-1x.fa-inverse
-                        h4.my-3 BESS & Inverter-Based Resources
-                        p.text-muted
-                            | Advisory for BESS, solar, wind and hybrid projects, including system strength, EMT model review, stability performance, fault ride-through and inverter control risks.
-
-                    .col-md-4
-                        span.fa-stack.fa-4x
-                            i.fas.fa-circle.fa-stack-2x.text-primary
-                            i.fas.fa-industry.fa-stack-1x.fa-inverse
-                        h4.my-3 Large Load Connections
-                        p.text-muted
-                            | Connection strategy for data centres, hydrogen, electrification and flexible demand projects, including network impact, power quality and operational risk assessment.
-
-        section#expertise.page-section.bg-light
-            .container
-                .text-center
-                    h2.section-heading.text-uppercase Technical Expertise
-                    h3.section-subheading.text-muted Practical power system insight for projects facing complex connection and compliance challenges.
-
-                .row
-                    .col-lg-4.col-sm-6.mb-4
-                        .portfolio-item
-                            .portfolio-caption
-                                .portfolio-caption-heading System Strength
-                                .portfolio-caption-subheading.text-muted
-                                    | Assessment strategy, remediation options, inverter interaction risks and system strength charging pathways.
-
-                    .col-lg-4.col-sm-6.mb-4
-                        .portfolio-item
-                            .portfolio-caption
-                                .portfolio-caption-heading EMT & RMS Studies
-                                .portfolio-caption-subheading.text-muted
-                                    | Review of PSCAD, PSS®E and PowerFactory study scope, model quality, benchmarking and dynamic performance evidence.
-
-                    .col-lg-4.col-sm-6.mb-4
-                        .portfolio-item
-                            .portfolio-caption
-                                .portfolio-caption-heading GPS & NER Compliance
-                                .portfolio-caption-subheading.text-muted
-                                    | Access standard negotiation, compliance evidence review and practical interpretation of NER technical obligations.
-
-                    .col-lg-4.col-sm-6.mb-4
-                        .portfolio-item
-                            .portfolio-caption
-                                .portfolio-caption-heading BESS Control Performance
-                                .portfolio-caption-subheading.text-muted
-                                    | Review of GFM/GFL behaviour, FRT, active power recovery, voltage control, damping and control interaction issues.
-
-                    .col-lg-4.col-sm-6.mb-4
-                        .portfolio-item
-                            .portfolio-caption
-                                .portfolio-caption-heading Power Quality
-                                .portfolio-caption-subheading.text-muted
-                                    | Harmonics, voltage fluctuations, reactive capability, plant control accuracy and compliance risk management.
-
-                    .col-lg-4.col-sm-6.mb-4
-                        .portfolio-item
-                            .portfolio-caption
-                                .portfolio-caption-heading Independent Technical Review
-                                .portfolio-caption-subheading.text-muted
-                                    | Owner’s engineer support, due diligence, connection risk review and technical challenge of consultant/OEM submissions.
-
-        section#about.page-section
-            .container
-                .text-center
-                    h2.section-heading.text-uppercase About EcoGrid Advisory
-                    h3.section-subheading.text-muted Independent, technically rigorous and commercially pragmatic advice for the energy transition.
-
-                .row.justify-content-center
-                    .col-lg-10
-                        p.text-muted
-                            | EcoGrid Advisory Pty Ltd provides specialist technical and regulatory advisory services for renewable generation, battery energy storage systems and large industrial load connections across the Australian National Electricity Market.
-                        p.text-muted
-                            | We bring deep power system modelling expertise, practical connection experience and a strong understanding of NSP and AEMO expectations. Our work helps clients identify technical risks early, develop credible connection strategies and progress projects through increasingly complex approval pathways.
-                        p.text-muted
-                            | EcoGrid Advisory supports developers, OEMs, investors, consultants and energy users who need senior-level insight into grid connection, system strength, access standards, plant performance and compliance strategy.
-
-        section.page-section.bg-light
-            .container
-                .text-center
-                    h2.section-heading.text-uppercase Why Clients Engage Us
-                    h3.section-subheading.text-muted Senior technical judgement for high-value connection decisions.
-
-                .row.text-center
-                    .col-md-3
-                        h4.my-3 NEM Expertise
-                        p.text-muted
-                            | Current, practical understanding of Australian grid connection and compliance requirements.
-
-                    .col-md-3
-                        h4.my-3 Technical Depth
-                        p.text-muted
-                            | Power system modelling, inverter behaviour, system strength and stability insight.
-
-                    .col-md-3
-                        h4.my-3 Regulatory Clarity
-                        p.text-muted
-                            | Clear positioning on access standards, NER obligations and evidence expectations.
-
-                    .col-md-3
-                        h4.my-3 Commercial Focus
-                        p.text-muted
-                            | Advice that supports bankable project outcomes while managing technical risk.
-
-        section#contact.page-section
-            .container
-                .text-center
-                    h2.section-heading.text-uppercase Contact EcoGrid Advisory
-                    h3.section-subheading.text-muted Discuss your project, connection challenge or technical review requirement.
-
-                .row.justify-content-center
-                    .col-lg-8.text-center
-                        p.large.text-muted
-                            | For enquiries regarding grid connection strategy, BESS performance, large load connections or independent technical review, please contact EcoGrid Advisory.
-                        p
-                            a.btn.btn-primary.btn-xl.text-uppercase(href='mailto:info@ecogridadvisory.com.au') Email EcoGrid Advisory
-                        p.text-muted
-                            | Melbourne, Victoria, Australia
-
-        footer.footer.py-4
-            .container
-                .row.align-items-center
-                    .col-lg-4.text-lg-start
-                        | Copyright &copy; EcoGrid Advisory 2026
-                    .col-lg-4.my-3.my-lg-0
-                    .col-lg-4.text-lg-end
-                        a.link-dark.text-decoration-none.me-3(href='#page-top') Back to top
-
-        script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js')
-        script(src='js/scripts.js')
+        meta(charset="utf-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        title EcoGrid Advisory | Grid Connection & Power System Advice
+        meta(name="description" content="Melbourne-based power system advisory for battery storage, renewable energy and large load connections in Australia’s National Electricity Market.")
+        meta(name="theme-color" content="#082f3e")
+        link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
+        link(rel="icon" href="assets/site/mark.svg" type="image/svg+xml")
+        link(rel="stylesheet" href="css/styles.css")
+        meta(property="og:site_name" content="EcoGrid Advisory")
+        meta(property="og:locale" content="en_AU")
+        meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
+        meta(property="og:type" content="website")
+        meta(property="og:url" content="https://www.ecogridadvisory.com.au/")
+        meta(property="og:description" content="Independent technical advice for battery storage, renewable energy and large load projects in Australia’s National Electricity Market.")
+        meta(property="og:image" content="https://www.ecogridadvisory.com.au/assets/site/social.jpg")
+        meta(property="og:image:width" content="1200")
+        meta(property="og:image:height" content="630")
+        meta(name="twitter:card" content="summary_large_image")
+        script(type="application/ld+json").
+            {"@context":"https://schema.org","@type":"Organization","name":"EcoGrid Advisory","url":"https://www.ecogridadvisory.com.au/","email":"info@ecogridadvisory.com.au","logo":"https://www.ecogridadvisory.com.au/assets/site/mark.svg","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"VIC","addressCountry":"AU"}}
+        script(src="js/scripts.js" defer)
+    body#top
+        a.skip(href="#main") Skip to content
+        header.site-head
+            .wrap.bar
+                +brand
+                nav#nav(aria-label="Main navigation")
+                    a(href="#services") Services
+                    a(href="#capabilities") Expertise
+                    a(href="#approach") Approach
+                    a(href="#why") About
+                    a.mobile-contact(href="#contact") Get in touch
+                a.btn.dark.head-contact(href="#contact") Get in touch
+                    +arrow('ne')
+                button.menu(type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation" hidden)
+                    span
+                    span
+        main#main
+            section.hero(aria-labelledby="hero-title")
+                img.landscape(src="assets/site/grid.webp" width="1983" height="793" fetchpriority="high" alt="")
+                .wrap
+                    .eyebrow Australian National Electricity Market
+                    h1#hero-title
+                        span Grid connection &amp;
+                        span power system advice
+                    p We help developers, investors and large energy users connect battery storage, renewables and industrial projects to the grid.
+                    .actions
+                        a.btn.mint(href="#contact") Discuss your project
+                            +arrow('ne')
+                        a.text-link(href="#services") Explore services
+                            +arrow('down')
+            section.section.services#services(aria-labelledby="services-title")
+                .wrap
+                    .eyebrow Services
+                    h2#services-title How we can help
+                    .cards
+                        each item, i in services
+                            article.card
+                                .scene
+                                    img(src='assets/site/'+item.key+'.webp' width="925" height="376" loading="lazy" alt="")
+                                .card-body
+                                    h3= item.title
+                                    p= item.summary
+                                    a.text-link.more(href="#contact" data-service=item.key aria-label='View service: '+item.title) View service
+                                        +arrow()
+                            dialog(id=item.key aria-labelledby=item.key+'-title')
+                                .dialog-inner
+                                    button.close(type="button" aria-label="Close service details")
+                                    .eyebrow= item.title
+                                    h3(id=item.key+'-title')= item.question
+                                    p= item.detail
+                                    h4 What we can provide
+                                    ul
+                                        each output in item.outputs
+                                            li= output
+                                    p.hint= item.request
+                                    a.btn.dark.choose(href="#contact" data-topic=item.title) Discuss your project
+                                        +arrow('ne')
+            section.section.expertise#capabilities(aria-labelledby="expertise-title")
+                .wrap.split#expertise
+                    div
+                        .eyebrow Technical expertise
+                        h2#expertise-title Power system studies &amp; review
+                        p We help you scope the studies needed at each stage, from the first connection enquiry through R1 model submission and R2 validation.
+                    .topics
+                        each skill, i in skills
+                            details(open=i===0)
+                                summary= skill[0]
+                                p= skill[1]
+            section.section.approach#approach(aria-labelledby="approach-title")
+                .wrap
+                    .eyebrow Our approach
+                    h2#approach-title Working with EcoGrid
+                    ol.steps
+                        each step, i in processSteps
+                            li
+                                span(aria-hidden="true")= '0'+(i+1)
+                                h3= step[0]
+                                p= step[1]
+            section.section.about#why(aria-labelledby="about-title")
+                .wrap.split#about
+                    div
+                        .eyebrow About EcoGrid
+                        h2#about-title Independent advice, based in Melbourne.
+                    div
+                        p EcoGrid Advisory is a specialist power system consultancy working across Australia’s National Electricity Market (NEM).
+                        p We work with project developers, investors and engineering teams to assess connection risks and prepare for technical discussions with networks, AEMO and equipment suppliers.
+                        a.text-link(href="#contact") Talk to EcoGrid
+                            +arrow('ne')
+            section.section.contact#contact(aria-labelledby="contact-title")
+                .wrap.split
+                    div
+                        .eyebrow Get in touch
+                        h2#contact-title Tell us about your project
+                        p Include your site location, proposed capacity and the connection question you’d like us to look at.
+                        .address
+                            a.mail(href='mailto:'+email)= email
+                            button.copy-email(type="button" aria-label="Copy email address" title="Copy email address" hidden)
+                                svg(width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true")
+                                    rect(x="8" y="8" width="13" height="13" rx="2")
+                                    path(d="M15 5V4a2 2 0 00-2-2H4a2 2 0 00-2 2v9a2 2 0 002 2h1")
+                        .status(role="status" id="copied-email")
+                    form#enquiry(hidden)
+                        label(for="interest") What can we help with?
+                        select#interest
+                            option General enquiry
+                            each service in services
+                                option= service.title
+                            option Technical due diligence
+                        label(for="brief") Project details
+                            span  (optional)
+                        textarea#brief(rows="3" maxlength="900" placeholder="Location, capacity, project stage and questions…")
+                        .actions
+                            button.btn.mint(type="submit") Open email draft
+                                +arrow('ne')
+                            button.copy-brief.text-link(type="button") Copy enquiry
+                        p.disclosure Review and send the draft in your email app. This site doesn’t store or send your details.
+                        .status(role="status" id="copied-brief")
+        footer
+            .wrap.bar
+                +brand
+                small © EcoGrid Advisory · Melbourne, Victoria, Australia
+                a.text-link(href="#top") Back to top
+                    +arrow('up')

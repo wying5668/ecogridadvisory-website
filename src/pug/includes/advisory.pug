@@ -1,0 +1,63 @@
+-
+    const services = [
+        {
+            key: 'substation', title: 'Grid connection strategy',
+            summary: 'Compare connection options, prepare an application or respond to technical questions from the network.',
+            question: 'Which connection option should we take forward?',
+            detail: 'We review your site, proposed capacity and network correspondence to identify what could affect cost, timing or access to the grid.',
+            outputs: [
+                'A comparison of connection points, constraints and study requirements',
+                'A position on proposed access standards and evidence still needed',
+                'A prioritised list of questions for the network service provider and AEMO'
+            ],
+            request: 'For an initial discussion, share the site location, project size and any connection enquiry response.'
+        },
+        {
+            key: 'storage', title: 'BESS & renewables',
+            summary: 'Assess how battery storage, wind, solar and hybrid plants will perform under the proposed network conditions.',
+            question: 'Will the plant meet its performance standards?',
+            detail: 'We examine how the inverter controls, plant model and network conditions affect performance. We help developers test assumptions before committing to equipment or a design.',
+            outputs: [
+                'Review of system strength, stability and grid-forming controls',
+                'A study scope for testing plant and network interactions',
+                'Model and results review against generator performance standards'
+            ],
+            request: 'Include the technology, MW and MWh where applicable, proposed connection point and study stage.'
+        },
+        {
+            key: 'demand', title: 'Large load connections',
+            summary: 'Plan how to connect data centres, hydrogen production and industrial loads as demand grows.',
+            question: 'How much demand can the site connect, and when?',
+            detail: 'We compare the load profile and planned expansion with network information to identify likely constraints and the studies needed to confirm supply.',
+            outputs: [
+                'An assessment of supply options and staged demand growth',
+                'A review of voltage, harmonics and network impact risks',
+                'Options for managing constraints through staging or flexible demand'
+            ],
+            request: 'Include the site, initial and ultimate demand in MW, expected load profile and target energisation date.'
+        }
+    ];
+    const skills = [
+        ['Connection applications & performance standards', 'We review connection enquiries, proposed generator performance standards (GPS) and supporting studies. We identify the evidence needed to address questions from network service providers and the Australian Energy Market Operator (AEMO).'],
+        ['System strength & stability', 'We assess the network conditions that matter for inverter performance, including weak grid conditions, fault recovery and interactions between nearby plants. We help compare mitigation options and specify the studies needed to test them.'],
+        ['Power system models & EMT studies', 'We review PSCAD, PSS®E and PowerFactory models and compare RMS and electromagnetic transient (EMT) study results. We check whether the models support the proposed operating limits and flag differences for the equipment supplier.'],
+        ['Power quality & network impact', 'We review voltage changes, harmonics and network constraints under different operating conditions. We identify where a change in plant design or operating strategy warrants further study.'],
+        ['Technical due diligence', 'For acquisitions and investment decisions, we review connection agreements, study results and outstanding approvals. We distinguish risks that may change cost or timing from matters that can be addressed during design and commissioning.']
+    ];
+    const processSteps = [
+        ['Define the decision', 'Tell us what you need to decide, the deadlines you face and the information you already have. We agree the scope and deliverables with you.'],
+        ['Test the assumptions', 'We check the network data, models and study results that affect your decision, then compare practical alternatives.'],
+        ['Agree the next steps', 'You receive a recommendation, the technical basis for it and a list of actions to take to your network provider, supplier or investment team.']
+    ];
+    const email = 'info@ecogridadvisory.com.au';
+
+mixin arrow(direction)
+    svg.arrow(class=direction viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
+        path(d="M4 12h16m-7-7 7 7-7 7")
+
+mixin brand
+    a.brand(href="#top" aria-label="EcoGrid Advisory home")
+        img(src="assets/site/mark.svg" width="42" height="42" alt="")
+        span EcoGrid
+            = ' '
+            span Advisory

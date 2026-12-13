@@ -55,16 +55,24 @@
     const defaultHint = guide.textContent;
     function updateHint() {
         const choice = [...document.querySelectorAll('.choose')].find(link => link.dataset.topic === interest.value);
-        guide.textContent = choice ? choice.closest('dialog').querySelector('.hint').textContent :
-            interest.value === 'Technical due diligence' ? 'Include the asset type, investment stage and decision deadline. Leave out confidential details.' : defaultHint;
+        const studyHint = interest.selectedOptions[0]?.dataset.hint;
+        if (studyHint) guide.textContent = studyHint;
+        else if (choice) guide.textContent = choice.closest('dialog').querySelector('.hint').textContent;
+        else if (interest.value === 'Technical due diligence') guide.textContent = 'Include the asset type, investment stage and decision deadline. Leave out confidential details.';
+        else guide.textContent = defaultHint;
     }
+    const requested = new URLSearchParams(window.location.search).get('study');
+    const topic = [...interest.options].find(option => option.dataset.key === requested);
+    if (topic) interest.value = topic.value;
+    updateHint();
     interest.addEventListener('change', updateHint);
     window.addEventListener('pageshow', updateHint);
     const address = 'info@ecogridadvisory.com.au';
     const subject = () => 'Project enquiry | ' + interest.value;
     function message() {
         return ['Hello EcoGrid Advisory,', '',
-            'I would like to discuss ' + (interest.value === 'General enquiry' ? 'a project' : interest.value.startsWith('BESS') ? interest.value : interest.value.toLowerCase()) + '.',
+            'I would like to discuss a project with your team.',
+            'Enquiry: ' + interest.value,
             ...(stage.value ? ['', 'Project stage: ' + stage.value] : []),
             '', brief.value.trim() || 'Project location:\nCapacity:\nConnection question:', '', 'Kind regards,', ''].join('\n');
     }

@@ -1,0 +1,79 @@
+-
+    const canonical = 'https://www.ecogridadvisory.com.au/' + study.key;
+    const contact = 'index.html?study=' + study.key + '#contact';
+doctype html
+html(lang="en-AU")
+    head
+        meta(charset="utf-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        title= study.title + ' | EcoGrid Advisory'
+        meta(name="description" content=study.intro)
+        link(rel="canonical" href=canonical)
+        link(rel="icon" href="assets/site/mark.svg" type="image/svg+xml")
+        link(rel="stylesheet" href="css/styles.css?v=2")
+        meta(name="theme-color" content="#082f3e")
+        meta(property="og:site_name" content="EcoGrid Advisory")
+        meta(property="og:locale" content="en_AU")
+        meta(property="og:title" content=study.title)
+        meta(property="og:type" content="website")
+        meta(property="og:url" content=canonical)
+        meta(property="og:description" content=study.intro)
+        meta(property="og:image" content="https://www.ecogridadvisory.com.au/assets/site/social.jpg")
+        meta(name="twitter:card" content="summary_large_image")
+        script(type="application/ld+json")!= JSON.stringify({"@context":"https://schema.org","@type":"Service",url:canonical,name:study.title,description:study.intro,provider:{"@type":"Organization",name:"EcoGrid Advisory",url:"https://www.ecogridadvisory.com.au/"},areaServed:"Australian National Electricity Market"})
+    body.study
+        a.skip(href="#main") Skip to content
+        header.site-head
+            .wrap.bar
+                +brand('index.html')
+                a.text-link.back(href="index.html#engineering")
+                    +arrow("west")
+                    | All studies
+                a.btn.dark.study-contact(href=contact) Discuss a study
+                    +arrow("ne")
+        main#main
+            .study-hero
+                svg.field(viewBox="0 0 540 340" fill="none" aria-hidden="true" preserveAspectRatio="none")
+                    - const variant = studies.indexOf(study)
+                    each i in Array.from({length: 26}, (_,n)=>n)
+                        path(d='M0 '+(135+i*7)+' C190 '+(350-i*14)+' 265 '+(-175+i*19+variant*18)+' 540 '+(65+i*8) stroke="#83efd3" stroke-width="1.2" opacity=(0.2+i/48))
+                .wrap
+                    .eyebrow Engineering services
+                    h1= study.title
+                    p= study.intro
+            .wrap.study-content
+                article
+                    h2= study.question
+                    p= study.answer
+                    each item,i in study.items
+                        section
+                            span(aria-hidden="true")= '0'+(i+1)
+                            div
+                                h3= item[0]
+                                p= item[1]
+                aside
+                    +studyIcon(study)
+                    h2 Typical deliverables
+                    ul
+                        each output in study.outputs
+                            li= output
+                    h3 To scope your study
+                    p= study.request
+                    a.btn.dark(href=contact) Discuss this study
+                        +arrow("ne")
+                    a.mail(href='mailto:'+email)= email
+            .related
+                .wrap
+                    h2 Other engineering services
+                    .other-studies
+                        each item in studies
+                            if item !== study
+                                a(href=item.key+'.html')
+                                    span= item.title
+                                    +arrow()
+        footer
+            .wrap.bar
+                +brand('index.html')
+                small © EcoGrid Advisory · Melbourne, Victoria, Australia
+                a.text-link(href="index.html#services") Services
+                    +arrow()

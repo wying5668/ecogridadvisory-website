@@ -1,0 +1,70 @@
+-
+    const studies = [
+        {
+            key: 'protection-coordination',
+            title: 'Protection coordination & fault studies',
+            topic: 'Protection coordination',
+            icon: 'M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5L12 2Z M7 12h2.8l1.6-4 2.2 8 1.4-4h2',
+            intro: 'Check relay sensitivity, grading and fault clearance for new connections and existing feeders.',
+            question: 'Will the right breaker open first?',
+            answer: 'Adding a battery or generator can change the current seen by each relay. We trace the supply paths to each fault and assess which device should operate first, what provides backup and which sources can continue feeding the fault.',
+            items: [
+                ['Fault levels and sensitivity', 'Compare phase and earth faults under the nominated network conditions, with the plant connected and disconnected. Check pickup against the current at each protection CT.'],
+                ['Relay and recloser grading', 'Review phase, earth, sensitive earth and negative-sequence elements where fitted. Compare time-current curves and distinguish relay operating time from breaker interruption.'],
+                ['Fault clearance and equipment duty', 'Review primary and backup trip paths, bypass arrangements and residual infeed. Where breaker data and equipment ratings are available, assess clearing time and thermal duty.']
+            ],
+            outputs: ['Fault-location tables showing device currents and operating factors', 'Time-current curves, grading intervals and a proposed settings schedule', 'Protection responsibilities, trip matrix and departures for network review'],
+            request: 'Include the network voltage, proposed plant size and protection concern. Identify any available single-line diagram and relay settings.'
+        },
+        {
+            key: 'network-impact',
+            title: 'Steady-state network impact studies',
+            topic: 'Network impact study',
+            icon: 'M3 3v18h18 M6 16l5-6 4 3 6-9 M17 4h4v4',
+            intro: 'Test export, import and new demand against feeder ratings and voltage limits.',
+            question: 'How much power can the site import or export?',
+            answer: 'For a battery, charging can be as important as export. We compare the proposed operating range with the existing network, identify the limiting asset or voltage condition and test practical alternatives.',
+            items: [
+                ['Define the operating cases', 'Agree on demand, generation, network switching and relevant outages. Establish comparable cases with and without the project.'],
+                ['Test the proposed operating range', 'Run load flows across charging, discharging, reactive power and relevant control modes. Check voltage rise and drop, thermal loading and reverse power flow.'],
+                ['Compare practical options', 'Where a limit is exceeded, compare the effects of operating controls, staging and connection options. Identify where network data or approval is still required.']
+            ],
+            outputs: ['A study case register with demand and dispatch assumptions', 'Before-and-after voltage and equipment loading tables', 'Limiting conditions and the effect of proposed mitigations'],
+            request: 'Include the location, connection voltage, import and export MW, and the capacity or operating constraint under review.'
+        },
+        {
+            key: 'power-system-modelling',
+            title: 'Power system models & automation',
+            topic: 'Modelling and automation',
+            icon: 'M8 5H4v14h4 M16 5h4v14h-4 M14 3l-4 18 M1 12h3m16 0h3',
+            intro: 'Build or check network models and automate repeat studies in SINCAL and PowerFactory.',
+            question: 'Can your team reproduce the study?',
+            answer: 'We help engineering teams reconcile a network model with its drawings and source records, then automate recurring study cases and reports. This makes design changes easier to test and explain.',
+            items: [
+                ['Model development and checking', 'Check connectivity, equipment data, source equivalents, switching states and measurement terminals against the supplied engineering records.'],
+                ['Study automation', 'Build repeatable Python workflows for agreed load flow, short-circuit and protection cases using the native study software. Capture case inputs and device results together.'],
+                ['Independent replay', 'Compare selected automated results with manual runs. Where two tools disagree, check the physical terminal, operating state, current definition and calculation method before comparing results.']
+            ],
+            outputs: ['A working model or model comparison with the agreed changes identified', 'Reusable case inputs, scripts and consistent result tables', 'Replay instructions and checks for future model revisions'],
+            request: 'Tell us which software and version you use, the study you repeat and the result or report you want to produce.'
+        },
+        {
+            key: 'technical-review',
+            title: 'Technical review & network submissions',
+            topic: 'Technical review and submissions',
+            icon: 'M5 2h10l4 4v16H5Z M14 2v6h5 M8 11h5 M8 16l2.5 2.5L16 13',
+            intro: 'Check studies, drawings and settings against each other and respond to network review comments.',
+            question: 'What is needed for the next submission?',
+            answer: 'We help developers and engineering teams turn network comments into specific technical actions. We check the supporting studies and identify which points can be answered, which need more evidence and which require a decision from the network.',
+            items: [
+                ['Review the study scope', 'Map the project requirements and reviewer comments to the cases, drawings and calculations needed to answer them. Identify gaps, duplicated tasks and dependencies.'],
+                ['Reconcile the engineering documents', 'Compare single-line diagrams, protection schematics, settings schedules, model inputs and reported results. Check that revisions carry through to the right figures and tables.'],
+                ['Prepare the response', 'Draft a response for each material comment, point to the supporting evidence and describe remaining design decisions. Prepare the affected documents for client review.']
+            ],
+            outputs: ['A prioritised technical review and study scope', 'A comment-response register with evidence and responsibilities', 'Targeted report, settings table and schematic updates within the agreed scope'],
+            request: 'Include the project stage, document types, review deadline and the main questions raised by the network or your project team.'
+        }
+    ];
+mixin studyIcon(item)
+    svg.study-icon(width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
+        path(d=item.icon)

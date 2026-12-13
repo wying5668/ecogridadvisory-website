@@ -55,8 +55,8 @@ mixin arrow(direction)
     svg.arrow(class=direction viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
         path(d="M4 12h16m-7-7 7 7-7 7")
 
-mixin brand
-    a.brand(href="#top" aria-label="EcoGrid Advisory home")
+mixin brand(home='#top')
+    a.brand(href=home aria-label="EcoGrid Advisory home")
         img(src="assets/site/mark.svg" width="42" height="42" alt="")
         span EcoGrid
             = ' '

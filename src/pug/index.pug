@@ -1,15 +1,16 @@
 include includes/advisory.pug
+include includes/studies.pug
 doctype html
 html(lang="en-AU")
     head
         meta(charset="utf-8")
         meta(name="viewport" content="width=device-width, initial-scale=1")
         title EcoGrid Advisory | Grid Connection & Power System Advice
-        meta(name="description" content="Melbourne-based power system advisory for battery storage, renewable energy and large load connections in Australia’s National Electricity Market.")
+        meta(name="description" content="Melbourne-based grid connection advice, protection coordination and network impact studies for battery storage, renewables and large loads across Australia’s NEM.")
         meta(name="theme-color" content="#082f3e")
         link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
         link(rel="icon" href="assets/site/mark.svg" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css")
+        link(rel="stylesheet" href="css/styles.css?v=2")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
         meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
@@ -22,8 +23,8 @@ html(lang="en-AU")
         meta(name="twitter:card" content="summary_large_image")
         script(type="application/ld+json").
             {"@context":"https://schema.org","@type":"Organization","name":"EcoGrid Advisory","url":"https://www.ecogridadvisory.com.au/","email":"info@ecogridadvisory.com.au","logo":"https://www.ecogridadvisory.com.au/assets/site/mark.svg","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"VIC","addressCountry":"AU"}}
-        script(type="application/ld+json")!= JSON.stringify({"@context":"https://schema.org","@type":"ItemList",itemListElement:services.map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.summary,provider:{"@type":"Organization",name:"EcoGrid Advisory",url:"https://www.ecogridadvisory.com.au/"},areaServed:"Australian National Electricity Market"}}))})
-        script(src="js/scripts.js" defer)
+        script(type="application/ld+json")!= JSON.stringify({"@context":"https://schema.org","@type":"ItemList",itemListElement:services.concat(studies.map(s=>({title:s.title,summary:s.intro}))).map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.summary,provider:{"@type":"Organization",name:"EcoGrid Advisory",url:"https://www.ecogridadvisory.com.au/"},areaServed:"Australian National Electricity Market"}}))})
+        script(src="js/scripts.js?v=2" defer)
     body#top
         a.skip(href="#main") Skip to content
         header.site-head
@@ -31,8 +32,8 @@ html(lang="en-AU")
                 +brand
                 nav#nav(aria-label="Main navigation")
                     a(href="#services") Services
+                    a(href="#engineering") Studies
                     a(href="#capabilities") Expertise
-                    a(href="#approach") Approach
                     a(href="#why") About
                     a.mobile-contact(href="#contact") Get in touch
                 a.btn.dark.head-contact(href="#contact") Get in touch
@@ -59,7 +60,7 @@ html(lang="en-AU")
                     .eyebrow Services
                     .services-head
                         h2#services-title How we can help
-                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf" download aria-label="Download our capability statement (PDF, 350 KB)")
+                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=2" download aria-label="Download our capability statement (PDF)")
                             svg(width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
                                 path(d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4")
                             | Capability statement
@@ -87,6 +88,18 @@ html(lang="en-AU")
                                     p.hint= item.request
                                     a.btn.dark.choose(href="#contact" data-topic=item.title) Discuss your project
                                         +arrow('ne')
+            section.section.engineering#engineering(aria-labelledby="engineering-title")
+                .wrap
+                    .eyebrow Engineering services
+                    h2#engineering-title Studies &amp; technical support
+                    .study-directory
+                        each item in studies
+                            a.study-link(href=item.key+'.html')
+                                +studyIcon(item)
+                                div
+                                    h3= item.title
+                                    p= item.intro
+                                +arrow()
             section.section.expertise#capabilities(aria-labelledby="expertise-title")
                 .wrap.split#expertise
                     div
@@ -137,6 +150,8 @@ html(lang="en-AU")
                             option General enquiry
                             each service in services
                                 option= service.title
+                            each study in studies
+                                option(data-key=study.key data-hint=study.request)= study.topic
                             option Technical due diligence
                         label(for="stage") Project stage
                         select#stage

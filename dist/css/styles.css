@@ -244,7 +244,7 @@ a:hover > .up {
   box-shadow: 0 1px 0 rgba(3, 40, 55, 0.07);
 }
 
-.bar, .brand, nav {
+.bar, nav {
   display: flex;
   align-items: center;
 }
@@ -255,16 +255,23 @@ a:hover > .up {
   min-height: var(--header);
 }
 
+/* Frame the invoice artwork without its asymmetric white margins. */
 .brand {
-  flex-shrink: 0;
-  gap: 10px;
-  font-size: 1.42rem;
-  font-weight: 800;
-  letter-spacing: -0.046em;
+  flex: none;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 204px;
+  aspect-ratio: 223/54;
 }
 
-.brand span span {
-  font-weight: 540;
+.brand img {
+  position: absolute;
+  height: auto;
+  max-width: none;
+  width: 139.4618834081%;
+  top: 0;
+  left: -13.4529147982%;
 }
 
 nav {
@@ -792,12 +799,7 @@ footer small {
 }
 
 footer .brand {
-  font-size: 1.2rem;
-}
-
-footer .brand img {
-  width: 36px;
-  height: 36px;
+  width: 179px;
 }
 
 @media (max-width: 1100px) {
@@ -866,11 +868,7 @@ footer .brand img {
     gap: 16px;
   }
   .brand {
-    font-size: 1.28rem;
-  }
-  .brand img {
-    width: 37px;
-    height: 37px;
+    width: 182px;
   }
   .head-contact {
     margin-left: auto;
@@ -1095,12 +1093,7 @@ footer .brand img {
     order: 3;
   }
   footer .brand {
-    gap: 7px;
-    font-size: 1.1rem;
-  }
-  footer .brand img {
-    width: 32px;
-    height: 32px;
+    width: min(160px, 49vw);
   }
   footer .text-link {
     font-size: 0.9rem;
@@ -1409,12 +1402,7 @@ footer .brand img {
     gap: 13px;
   }
   .study .brand {
-    gap: 6px;
-    font-size: 1.075rem;
-  }
-  .study .brand img {
-    width: 31px;
-    height: 31px;
+    width: min(172px, 49vw);
   }
   .study .back {
     font-size: 0.885rem;

@@ -66,6 +66,14 @@
         else if (interest.value === 'Technical due diligence') guide.textContent = 'Include the asset type, investment stage and decision deadline. Leave out confidential details.';
         else guide.textContent = defaultHint;
     }
+    for (const link of document.querySelectorAll('[data-enquiry]')) {
+        link.addEventListener('click', () => {
+            interest.value = link.dataset.enquiry;
+            updateHint();
+            document.getElementById('copied-brief').textContent = '';
+            window.requestAnimationFrame(() => brief.focus({ preventScroll: true }));
+        });
+    }
     const requested = new URLSearchParams(window.location.search).get('study');
     const topic = [...interest.options].find(option => option.dataset.key === requested);
     if (topic) interest.value = topic.value;

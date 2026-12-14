@@ -10,7 +10,7 @@ html(lang="en-AU")
         meta(name="theme-color" content="#082f3e")
         link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=6")
+        link(rel="stylesheet" href="css/styles.css?v=7")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
         meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
@@ -24,7 +24,7 @@ html(lang="en-AU")
         script(type="application/ld+json").
             {"@context":"https://schema.org","@type":"Organization","name":"EcoGrid Advisory","url":"https://www.ecogridadvisory.com.au/","email":"info@ecogridadvisory.com.au","logo":"https://www.ecogridadvisory.com.au/assets/site/ecogrid-advisory.svg","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"VIC","addressCountry":"AU"}}
         script(type="application/ld+json")!= JSON.stringify({"@context":"https://schema.org","@type":"ItemList",itemListElement:services.concat(studies.map(s=>({title:s.title,summary:s.intro}))).map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.summary,provider:{"@type":"Organization",name:"EcoGrid Advisory",url:"https://www.ecogridadvisory.com.au/"},areaServed:"Australian National Electricity Market"}}))})
-        script(src="js/scripts.js?v=3" defer)
+        script(src="js/scripts.js?v=4" defer)
     body#top
         a.skip(href="#main") Skip to content
         header.site-head
@@ -68,6 +68,11 @@ html(lang="en-AU")
                         li
                             strong 100+
                             span projects supported
+                        li.sub5-count
+                            a(href="#sub-5-mw")
+                                strong 39
+                                span #[span.unit sub-5 MW] projects
+                                +arrow('down')
                         li
                             strong 8.5+ GW
                             span in wind, solar and storage projects
@@ -79,7 +84,7 @@ html(lang="en-AU")
                     .eyebrow Services
                     .services-head
                         h2#services-title How we can help
-                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=7" download aria-label="Download our capability statement (PDF)")
+                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=8" download aria-label="Download our capability statement (PDF)")
                             svg(width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
                                 path(d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4")
                             | Capability statement
@@ -107,6 +112,13 @@ html(lang="en-AU")
                                     p.hint= item.request
                                     a.btn.dark.choose(href="#contact" data-topic=item.title) Discuss your project
                                         +arrow('ne')
+                    article.distribution-feature#sub-5-mw(aria-labelledby="sub5-title")
+                        div
+                            .eyebrow Distribution connections
+                            h3#sub5-title Sub-5 MW solar &amp; storage
+                        p Our principal engineer has supported 39 solar, battery and hybrid projects below 5 MW. We assess feeder capacity, voltage rise and harmonics, and coordinate protection on 11, 22 and 33 kV networks.
+                        a.text-link(href="#contact" data-enquiry="Sub-5 MW grid connection") Discuss your project
+                            +arrow('ne')
             section.section.engineering#engineering(aria-labelledby="engineering-title")
                 .wrap
                     .eyebrow Engineering services
@@ -148,8 +160,8 @@ html(lang="en-AU")
                         p EcoGrid Advisory is a Melbourne-based power system consultancy. Our principal engineer has worked with network operators, equipment manufacturers (OEMs) and developers on planning, grid connections and day-to-day operating issues.
                         p That experience spans consulting, controller development, factory and site acceptance testing (FAT and SAT), commissioning and incident investigation.
                         .distribution
-                            h3 Distribution connections
-                            p Across 40 solar, battery and hybrid projects in the 5 MW class, the work has included checking feeder capacity, assessing harmonics and coordinating protection on 11, 22 and 33 kV networks.
+                            h3 Sub-5 MW connection studies
+                            p For a battery on a distribution feeder, we check how much it can export when local demand is low and how much it can draw when the feeder is heavily loaded.
                         .distribution
                             h3 Electricity rules &amp; regulation
                             p Our principal engineer contributed to consultations on grid access standards under the National Electricity Rules and served on an AEMO task force implementing new system strength rules.
@@ -216,6 +228,7 @@ html(lang="en-AU")
                         label(for="interest") What can we help with?
                         select#interest
                             option General enquiry
+                            option(data-hint="Include the site, proposed export and charging limits, connection voltage and any network advice.") Sub-5 MW grid connection
                             each service in services
                                 option= service.title
                             each study in studies

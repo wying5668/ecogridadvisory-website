@@ -8,7 +8,7 @@
         <meta name="theme-color" content="#082f3e" />
         <link rel="canonical" href="https://www.ecogridadvisory.com.au/" />
         <link rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml" />
-        <link rel="stylesheet" href="css/styles.css?v=6" />
+        <link rel="stylesheet" href="css/styles.css?v=7" />
         <meta property="og:site_name" content="EcoGrid Advisory" />
         <meta property="og:locale" content="en_AU" />
         <meta property="og:title" content="Grid connection &amp; power system advice | EcoGrid Advisory" />
@@ -37,7 +37,7 @@
                 ]
             }
         </script>
-        <script src="js/scripts.js?v=3" defer></script>
+        <script src="js/scripts.js?v=4" defer></script>
     </head>
     <body id="top">
         <a class="skip" href="#main">Skip to content</a>
@@ -100,6 +100,16 @@
                             <strong>100+</strong>
                             <span>projects supported</span>
                         </li>
+                        <li class="sub5-count">
+                            <a href="#sub-5-mw">
+                                <strong>39</strong>
+                                <span>
+                                    <span class="unit">sub-5 MW</span>
+                                    projects
+                                </span>
+                                <svg class="arrow down" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                        </li>
                         <li>
                             <strong>8.5+ GW</strong>
                             <span>in wind, solar and storage projects</span>
@@ -116,7 +126,7 @@
                     <div class="eyebrow">Services</div>
                     <div class="services-head">
                         <h2 id="services-title">How we can help</h2>
-                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=7" download aria-label="Download our capability statement (PDF)">
+                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=8" download aria-label="Download our capability statement (PDF)">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>
                             Capability statement
                             <span>PDF</span>
@@ -214,6 +224,17 @@
                             </div>
                         </dialog>
                     </div>
+                    <article class="distribution-feature" id="sub-5-mw" aria-labelledby="sub5-title">
+                        <div>
+                            <div class="eyebrow">Distribution connections</div>
+                            <h3 id="sub5-title">Sub-5 MW solar &amp; storage</h3>
+                        </div>
+                        <p>Our principal engineer has supported 39 solar, battery and hybrid projects below 5 MW. We assess feeder capacity, voltage rise and harmonics, and coordinate protection on 11, 22 and 33 kV networks.</p>
+                        <a class="text-link" href="#contact" data-enquiry="Sub-5 MW grid connection">
+                            Discuss your project
+                            <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                    </article>
                 </div>
             </section>
             <section class="section engineering" id="engineering" aria-labelledby="engineering-title">
@@ -330,8 +351,8 @@
                         <p>EcoGrid Advisory is a Melbourne-based power system consultancy. Our principal engineer has worked with network operators, equipment manufacturers (OEMs) and developers on planning, grid connections and day-to-day operating issues.</p>
                         <p>That experience spans consulting, controller development, factory and site acceptance testing (FAT and SAT), commissioning and incident investigation.</p>
                         <div class="distribution">
-                            <h3>Distribution connections</h3>
-                            <p>Across 40 solar, battery and hybrid projects in the 5 MW class, the work has included checking feeder capacity, assessing harmonics and coordinating protection on 11, 22 and 33 kV networks.</p>
+                            <h3>Sub-5 MW connection studies</h3>
+                            <p>For a battery on a distribution feeder, we check how much it can export when local demand is low and how much it can draw when the feeder is heavily loaded.</p>
                         </div>
                         <div class="distribution">
                             <h3>Electricity rules &amp; regulation</h3>
@@ -427,6 +448,7 @@
                         <label for="interest">What can we help with?</label>
                         <select id="interest">
                             <option>General enquiry</option>
+                            <option data-hint="Include the site, proposed export and charging limits, connection voltage and any network advice.">Sub-5 MW grid connection</option>
                             <option>Grid connection strategy</option>
                             <option>BESS &amp; renewables</option>
                             <option>Large load connections</option>

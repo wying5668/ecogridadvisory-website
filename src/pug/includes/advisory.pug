@@ -2,9 +2,10 @@
     const services = [
         {
             key: 'substation', title: 'Grid connection strategy',
-            summary: 'Compare connection options, prepare an application or respond to technical questions from the network.',
+            summary: 'Compare connection points, weigh up network constraints and prepare a connection enquiry.',
+            study: 'connection-point-selection',
             question: 'Which connection option should we take forward?',
-            detail: 'We review your site, proposed capacity and network correspondence to identify what could affect cost, timing or access to the grid.',
+            detail: 'We compare candidate points of connection for your site and assess what could affect usable capacity, cost and timing. We also help prepare connection applications and respond to network questions.',
             outputs: [
                 'A comparison of connection points, constraints and study requirements',
                 'A position on proposed access standards and evidence still needed',
@@ -14,6 +15,7 @@
         },
         {
             key: 'storage', title: 'BESS & renewables',
+            study: 'hold-point-testing-r2-validation',
             summary: 'Assess how battery storage, wind, solar and hybrid plants will perform under the proposed network conditions.',
             question: 'Will the plant meet its performance standards?',
             detail: 'We examine how the inverter controls, plant model and network conditions affect performance. We help developers test assumptions before committing to equipment or a design.',
@@ -26,6 +28,7 @@
         },
         {
             key: 'demand', title: 'Large load connections',
+            study: 'transmission-planning',
             summary: 'Plan how to connect data centres, hydrogen production and industrial loads as demand grows.',
             question: 'How much demand can the site connect, and when?',
             detail: 'We compare staged demand with the available network capacity. For large inverter-based loads (LIBLs) such as data centres, we also assess how the load responds to a voltage disturbance and how it recovers.',
@@ -40,9 +43,9 @@
     const skills = [
         ['Connection applications & performance standards', 'We review connection enquiries, proposed generator performance standards (GPS) and supporting studies. We identify the evidence needed to address questions from network service providers and the Australian Energy Market Operator (AEMO).'],
         ['Network planning & technical assurance', 'When an outage limits export, we compare network reinforcement with options such as an automatic reduction in plant output (runback). We check which contingencies drive the limit and what evidence the network needs to assess each option.'],
-        ['System strength & stability', 'We review preliminary and full impact assessments and look at how nearby inverter controls interact. Where a plant is slow to recover after a fault, we examine the influence of grid strength, controller settings and other connected equipment.'],
-        ['Power system models & EMT studies', 'We compare wide-area RMS and electromagnetic transient (EMT) studies in PSS®E, PowerFactory and PSCAD. We trace differences to model assumptions, check R1 submissions and compare R2 models with field recordings.'],
-        ['Power quality & network impact', 'We assess voltage rise, harmonics and equipment loading. For a battery, we check export at low local demand and charging when the feeder is heavily loaded.'],
+        ['System strength & stability', 'We review preliminary and full impact assessments and look at how nearby inverter controls interact. Small-signal models help us identify oscillatory modes. Time-domain studies show how the plant recovers after a fault.'],
+        ['Power system models & EMT studies', 'We compare wide-area RMS and electromagnetic transient (EMT) studies in PSS®E, PowerFactory and PSCAD. We check R1 model submissions and use hold point test recordings to validate R2 models.'],
+        ['Power quality & network impact', 'We check how harmonic emissions and network resonances change with the connection and compare filter options. For a battery, we also check voltage rise during export and feeder loading during charging.'],
         ['Microgrid controls, testing & commissioning', 'We help define factory acceptance tests (FAT), site acceptance tests (SAT) and commissioning checks for controllers and protection. Test scenarios include loss of grid supply, islanded operation, black start and resynchronisation.'],
         ['Operations & incident investigation', 'We reconstruct events from plant records and measurements. For unexpected trips or oscillations, we examine how generator controls, protection and reactive power equipment such as static var compensators responded. We then define a test for the proposed fix.'],
         ['Large inverter-based loads (LIBLs)', 'For data centres and other large electronic loads, we review how uninterruptible power supplies, staged demand and load recovery affect the connection. We check how the proposed controls behave under different network strengths.'],

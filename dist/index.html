@@ -4,11 +4,11 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>EcoGrid Advisory | Grid Connection & Power System Advice</title>
-        <meta name="description" content="Melbourne-based grid connection advice, protection coordination and network impact studies for battery storage, renewables and large loads across Australia’s NEM." />
+        <meta name="description" content="Grid connection point selection, transmission planning, power system studies, protection, commissioning and R2 model validation across Australia’s NEM." />
         <meta name="theme-color" content="#082f3e" />
         <link rel="canonical" href="https://www.ecogridadvisory.com.au/" />
         <link rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml" />
-        <link rel="stylesheet" href="css/styles.css?v=8" />
+        <link rel="stylesheet" href="css/styles.css?v=9" />
         <meta property="og:site_name" content="EcoGrid Advisory" />
         <meta property="og:locale" content="en_AU" />
         <meta property="og:title" content="Grid connection &amp; power system advice | EcoGrid Advisory" />
@@ -27,13 +27,19 @@
                 "@context": "https://schema.org",
                 "@type": "ItemList",
                 "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "item": { "@type": "Service", "name": "Grid connection strategy", "description": "Compare connection options, prepare an application or respond to technical questions from the network.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 1, "item": { "@type": "Service", "name": "Grid connection strategy", "description": "Compare connection points, weigh up network constraints and prepare a connection enquiry.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
                     { "@type": "ListItem", "position": 2, "item": { "@type": "Service", "name": "BESS & renewables", "description": "Assess how battery storage, wind, solar and hybrid plants will perform under the proposed network conditions.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
                     { "@type": "ListItem", "position": 3, "item": { "@type": "Service", "name": "Large load connections", "description": "Plan how to connect data centres, hydrogen production and industrial loads as demand grows.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
-                    { "@type": "ListItem", "position": 4, "item": { "@type": "Service", "name": "Protection coordination & fault studies", "description": "Check relay sensitivity, grading and fault clearance for new connections and existing feeders.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
-                    { "@type": "ListItem", "position": 5, "item": { "@type": "Service", "name": "Steady-state network impact studies", "description": "Test export, import and new demand against feeder ratings and voltage limits.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
-                    { "@type": "ListItem", "position": 6, "item": { "@type": "Service", "name": "Power system models & automation", "description": "Check plant models against field data and automate repeat studies in SINCAL and PowerFactory.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
-                    { "@type": "ListItem", "position": 7, "item": { "@type": "Service", "name": "Technical review & network submissions", "description": "Review performance standards, models and commissioning evidence before the next network submission.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } }
+                    { "@type": "ListItem", "position": 4, "item": { "@type": "Service", "name": "Connection point selection", "description": "Compare substations, feeders and line connections before committing to a site or starting a connection enquiry.", "url": "https://www.ecogridadvisory.com.au/connection-point-selection", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 5, "item": { "@type": "Service", "name": "Transmission network planning", "description": "Assess transfer capability using AC contingency analysis (ACCC), P-V and Q-V curves, transient stability limits and critical clearing time (CCT).", "url": "https://www.ecogridadvisory.com.au/transmission-planning", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 6, "item": { "@type": "Service", "name": "Steady-state network impact studies", "description": "Test export, import and new demand against feeder ratings and voltage limits.", "url": "https://www.ecogridadvisory.com.au/network-impact", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 7, "item": { "@type": "Service", "name": "Protection coordination & fault studies", "description": "Check relay sensitivity, grading and fault clearance for new connections and existing feeders.", "url": "https://www.ecogridadvisory.com.au/protection-coordination", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 8, "item": { "@type": "Service", "name": "Harmonic analysis & power quality", "description": "Use impedance scans and harmonic studies to locate resonances, assess distortion and compare filter options.", "url": "https://www.ecogridadvisory.com.au/harmonic-analysis", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 9, "item": { "@type": "Service", "name": "Small-signal modelling & stability", "description": "Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis.", "url": "https://www.ecogridadvisory.com.au/small-signal-modelling", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 10, "item": { "@type": "Service", "name": "Transformer energisation studies", "description": "Model magnetising inrush, voltage dips and switching transients to assess how to energise a transformer.", "url": "https://www.ecogridadvisory.com.au/transformer-energisation", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 11, "item": { "@type": "Service", "name": "Power system models & automation", "description": "Check plant models against field data and automate repeat studies in SINCAL and PowerFactory.", "url": "https://www.ecogridadvisory.com.au/power-system-modelling", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 12, "item": { "@type": "Service", "name": "Hold point testing & R2 model validation", "description": "Plan commissioning tests, support site teams and compare measured plant responses with the submitted models.", "url": "https://www.ecogridadvisory.com.au/hold-point-testing-r2-validation", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } },
+                    { "@type": "ListItem", "position": 13, "item": { "@type": "Service", "name": "Technical review & network submissions", "description": "Review performance standards, models and commissioning evidence before the next network submission.", "url": "https://www.ecogridadvisory.com.au/technical-review", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" } }
                 ]
             }
         </script>
@@ -126,7 +132,7 @@
                     <div class="eyebrow">Services</div>
                     <div class="services-head">
                         <h2 id="services-title">How we can help</h2>
-                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=9" download aria-label="Download our capability statement (PDF)">
+                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=10" download aria-label="Download our capability statement (PDF)">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>
                             Capability statement
                             <span>PDF</span>
@@ -137,7 +143,7 @@
                             <div class="scene"><img src="assets/site/substation.webp" width="925" height="376" loading="lazy" alt="" /></div>
                             <div class="card-body">
                                 <h3>Grid connection strategy</h3>
-                                <p>Compare connection options, prepare an application or respond to technical questions from the network.</p>
+                                <p>Compare connection points, weigh up network constraints and prepare a connection enquiry.</p>
                                 <a class="text-link more" href="#contact" data-service="substation" aria-label="View service: Grid connection strategy">
                                     View service
                                     <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
@@ -149,13 +155,17 @@
                                 <button class="close" type="button" aria-label="Close service details"></button>
                                 <div class="eyebrow">Grid connection strategy</div>
                                 <h3 id="substation-title">Which connection option should we take forward?</h3>
-                                <p>We review your site, proposed capacity and network correspondence to identify what could affect cost, timing or access to the grid.</p>
+                                <p>We compare candidate points of connection for your site and assess what could affect usable capacity, cost and timing. We also help prepare connection applications and respond to network questions.</p>
                                 <h4>What we can provide</h4>
                                 <ul>
                                     <li>A comparison of connection points, constraints and study requirements</li>
                                     <li>A position on proposed access standards and evidence still needed</li>
                                     <li>A prioritised list of questions for the network service provider and AEMO</li>
                                 </ul>
+                                <a class="text-link study-more" href="connection-point-selection.html">
+                                    Connection point selection
+                                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
                                 <p class="hint">For an initial discussion, share the site location, project size and any connection enquiry response.</p>
                                 <a class="btn dark choose" href="#contact" data-topic="Grid connection strategy">
                                     Discuss your project
@@ -186,6 +196,10 @@
                                     <li>A study scope for testing plant and network interactions</li>
                                     <li>Model and results review against generator performance standards</li>
                                 </ul>
+                                <a class="text-link study-more" href="hold-point-testing-r2-validation.html">
+                                    Hold point testing &amp; R2 model validation
+                                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
                                 <p class="hint">Include the technology, MW and MWh where applicable, proposed connection point and study stage.</p>
                                 <a class="btn dark choose" href="#contact" data-topic="BESS &amp; renewables">
                                     Discuss your project
@@ -216,6 +230,10 @@
                                     <li>An assessment of voltage, harmonics and load recovery after faults</li>
                                     <li>Options for managing constraints through staging or flexible demand</li>
                                 </ul>
+                                <a class="text-link study-more" href="transmission-planning.html">
+                                    Transmission network planning
+                                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                                </a>
                                 <p class="hint">Include the site, initial and ultimate demand in MW, expected load profile and target energisation date.</p>
                                 <a class="btn dark choose" href="#contact" data-topic="Large load connections">
                                     Discuss your project
@@ -241,40 +259,110 @@
                 <div class="wrap">
                     <div class="eyebrow">Engineering services</div>
                     <h2 id="engineering-title">Studies &amp; technical support</h2>
-                    <div class="study-directory">
-                        <a class="study-link" href="protection-coordination.html">
-                            <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5L12 2Z M7 12h2.8l1.6-4 2.2 8 1.4-4h2"></path></svg>
-                            <div>
-                                <h3>Protection coordination &amp; fault studies</h3>
-                                <p>Check relay sensitivity, grading and fault clearance for new connections and existing feeders.</p>
-                            </div>
-                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
-                        </a>
-                        <a class="study-link" href="network-impact.html">
-                            <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18 M6 16l5-6 4 3 6-9 M17 4h4v4"></path></svg>
-                            <div>
-                                <h3>Steady-state network impact studies</h3>
-                                <p>Test export, import and new demand against feeder ratings and voltage limits.</p>
-                            </div>
-                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
-                        </a>
-                        <a class="study-link" href="power-system-modelling.html">
-                            <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5H4v14h4 M16 5h4v14h-4 M14 3l-4 18 M1 12h3m16 0h3"></path></svg>
-                            <div>
-                                <h3>Power system models &amp; automation</h3>
-                                <p>Check plant models against field data and automate repeat studies in SINCAL and PowerFactory.</p>
-                            </div>
-                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
-                        </a>
-                        <a class="study-link" href="technical-review.html">
-                            <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5Z M14 2v6h5 M8 11h5 M8 16l2.5 2.5L16 13"></path></svg>
-                            <div>
-                                <h3>Technical review &amp; network submissions</h3>
-                                <p>Review performance standards, models and commissioning evidence before the next network submission.</p>
-                            </div>
-                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
-                        </a>
-                    </div>
+                    <section class="study-group" id="planning" aria-labelledby="planning-title">
+                        <h3 id="planning-title">
+                            <span aria-hidden="true">01</span>
+                            Connection &amp; network planning
+                        </h3>
+                        <div class="study-directory">
+                            <a class="study-link" href="connection-point-selection.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-7 7-13a7 7 0 0 0-14 0c0 6 7 13 7 13Z M15 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg>
+                                <div>
+                                    <h4>Connection point selection</h4>
+                                    <p>Compare substations, feeders and line connections before committing to a site or starting a connection enquiry.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="transmission-planning.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M5 4h14M9 12h6M5 22 11 2h2l6 20M7 17l9 4M17 17l-9 4M3 7v3m18-3v3"></path></svg>
+                                <div>
+                                    <h4>Transmission network planning</h4>
+                                    <p>Assess transfer capability using AC contingency analysis (ACCC), P-V and Q-V curves, transient stability limits and critical clearing time (CCT).</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="network-impact.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18 M6 16l5-6 4 3 6-9 M17 4h4v4"></path></svg>
+                                <div>
+                                    <h4>Steady-state network impact studies</h4>
+                                    <p>Test export, import and new demand against feeder ratings and voltage limits.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="protection-coordination.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5L12 2Z M7 12h2.8l1.6-4 2.2 8 1.4-4h2"></path></svg>
+                                <div>
+                                    <h4>Protection coordination &amp; fault studies</h4>
+                                    <p>Check relay sensitivity, grading and fault clearance for new connections and existing feeders.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                        </div>
+                    </section>
+                    <section class="study-group" id="performance" aria-labelledby="performance-title">
+                        <h3 id="performance-title">
+                            <span aria-hidden="true">02</span>
+                            Plant performance &amp; modelling
+                        </h3>
+                        <div class="study-directory">
+                            <a class="study-link" href="harmonic-analysis.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M2 12c3-13 7-13 10 0s7 13 10 0M2 12c1.5-5 3.5-5 5 0s3.5 5 5 0 3.5-5 5 0 3.5 5 5 0"></path></svg>
+                                <div>
+                                    <h4>Harmonic analysis &amp; power quality</h4>
+                                    <p>Use impedance scans and harmonic studies to locate resonances, assess distortion and compare filter options.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="small-signal-modelling.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M2 12c1.8-13 4.2-13 6 0s4.2 8 6 0 3.2-4 4.5 0 2.5 2 3.5 0"></path></svg>
+                                <div>
+                                    <h4>Small-signal modelling &amp; stability</h4>
+                                    <p>Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="transformer-energisation.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3M19 12h3M13 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M21 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M7 3h10M7 21h10"></path></svg>
+                                <div>
+                                    <h4>Transformer energisation studies</h4>
+                                    <p>Model magnetising inrush, voltage dips and switching transients to assess how to energise a transformer.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="power-system-modelling.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5H4v14h4 M16 5h4v14h-4 M14 3l-4 18 M1 12h3m16 0h3"></path></svg>
+                                <div>
+                                    <h4>Power system models &amp; automation</h4>
+                                    <p>Check plant models against field data and automate repeat studies in SINCAL and PowerFactory.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                        </div>
+                    </section>
+                    <section class="study-group" id="commissioning" aria-labelledby="commissioning-title">
+                        <h3 id="commissioning-title">
+                            <span aria-hidden="true">03</span>
+                            Commissioning &amp; technical review
+                        </h3>
+                        <div class="study-directory">
+                            <a class="study-link" href="hold-point-testing-r2-validation.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h14v20H5zM9 6h6M8 13h2l2-4 2 7 1-3h2M8 18h4"></path></svg>
+                                <div>
+                                    <h4>Hold point testing &amp; R2 model validation</h4>
+                                    <p>Plan commissioning tests, support site teams and compare measured plant responses with the submitted models.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                            <a class="study-link" href="technical-review.html">
+                                <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5Z M14 2v6h5 M8 11h5 M8 16l2.5 2.5L16 13"></path></svg>
+                                <div>
+                                    <h4>Technical review &amp; network submissions</h4>
+                                    <p>Review performance standards, models and commissioning evidence before the next network submission.</p>
+                                </div>
+                                <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                            </a>
+                        </div>
+                    </section>
                 </div>
             </section>
             <section class="section expertise" id="capabilities" aria-labelledby="expertise-title">
@@ -283,7 +371,7 @@
                         <div class="eyebrow">Technical expertise</div>
                         <h2 id="expertise-title">Power system studies &amp; review</h2>
                         <p>We help you decide which studies to run, what to ask the equipment supplier and how to demonstrate plant performance to the network. We also investigate problems that emerge after commissioning.</p>
-                        <a class="text-link" href="#contact" data-enquiry="Technical review and submissions">
+                        <a class="text-link" href="#contact" data-enquiry="Technical review">
                             Discuss a technical review
                             <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
                         </a>
@@ -299,15 +387,15 @@
                         </details>
                         <details>
                             <summary>System strength &amp; stability</summary>
-                            <p>We review preliminary and full impact assessments and look at how nearby inverter controls interact. Where a plant is slow to recover after a fault, we examine the influence of grid strength, controller settings and other connected equipment.</p>
+                            <p>We review preliminary and full impact assessments and look at how nearby inverter controls interact. Small-signal models help us identify oscillatory modes. Time-domain studies show how the plant recovers after a fault.</p>
                         </details>
                         <details>
                             <summary>Power system models &amp; EMT studies</summary>
-                            <p>We compare wide-area RMS and electromagnetic transient (EMT) studies in PSS®E, PowerFactory and PSCAD. We trace differences to model assumptions, check R1 submissions and compare R2 models with field recordings.</p>
+                            <p>We compare wide-area RMS and electromagnetic transient (EMT) studies in PSS®E, PowerFactory and PSCAD. We check R1 model submissions and use hold point test recordings to validate R2 models.</p>
                         </details>
                         <details>
                             <summary>Power quality &amp; network impact</summary>
-                            <p>We assess voltage rise, harmonics and equipment loading. For a battery, we check export at low local demand and charging when the feeder is heavily loaded.</p>
+                            <p>We check how harmonic emissions and network resonances change with the connection and compare filter options. For a battery, we also check voltage rise during export and feeder loading during charging.</p>
                         </details>
                         <details>
                             <summary>Microgrid controls, testing &amp; commissioning</summary>
@@ -470,16 +558,29 @@
                             <option>Grid connection strategy</option>
                             <option>BESS &amp; renewables</option>
                             <option>Large load connections</option>
-                            <option data-key="protection-coordination" data-hint="Include the network voltage, proposed plant size and protection concern. Identify any available single-line diagram and relay settings.">Protection coordination</option>
-                            <option data-key="network-impact" data-hint="Include the location, connection voltage, import and export MW, and the capacity or operating constraint under review.">Network impact study</option>
-                            <option data-key="power-system-modelling" data-hint="Tell us which software and version you use, the study you repeat and the result or report you want to produce.">Modelling and automation</option>
-                            <option data-key="technical-review" data-hint="Include the project stage, document types, review deadline and the main questions raised by the network or your project team.">Technical review and submissions</option>
+                            <optgroup label="Connection &amp; network planning">
+                                <option data-key="connection-point-selection" data-hint="Share the site or search area, target import and export in MW, timing and any connection points you are already considering.">Connection point selection</option>
+                                <option data-key="transmission-planning" data-hint="Identify the transfer corridor, proposed MW change, planning horizon and relevant outages. Let us know which load flow and dynamic models are available.">Transmission planning</option>
+                                <option data-key="network-impact" data-hint="Include the location, connection voltage, import and export MW, and the capacity or operating constraint under review.">Network impact study</option>
+                                <option data-key="protection-coordination" data-hint="Include the network voltage, proposed plant size and protection concern. Identify any available single-line diagram and relay settings.">Protection coordination</option>
+                            </optgroup>
+                            <optgroup label="Plant performance &amp; modelling">
+                                <option data-key="harmonic-analysis" data-hint="Include the connection voltage, plant type, cable arrangement and any available harmonic limits, impedance data or equipment spectra.">Harmonics &amp; power quality</option>
+                                <option data-key="small-signal-modelling" data-hint="Describe the oscillation or planning concern, operating point and available dynamic models, control data or event recordings.">Small-signal modelling</option>
+                                <option data-key="transformer-energisation" data-hint="Share the transformer rating, supply arrangement and intended switching sequence. List any available saturation data and network voltage limits.">Transformer energisation</option>
+                                <option data-key="power-system-modelling" data-hint="Tell us which software and version you use, the study you repeat and the result or report you want to produce.">Modelling and automation</option>
+                            </optgroup>
+                            <optgroup label="Commissioning &amp; technical review">
+                                <option data-key="hold-point-testing-r2-validation" data-hint="Tell us your next hold point, test dates, plant type and model versions. Identify any available test plan, GPS or site recordings.">Hold points &amp; R2 validation</option>
+                                <option data-key="technical-review" data-hint="Include the project stage, document types, review deadline and the main questions raised by the network or your project team.">Technical review</option>
+                            </optgroup>
                             <option>Technical due diligence</option>
                         </select>
                         <label for="stage">Project stage</label>
                         <select id="stage">
                             <option value="">Select a stage (optional)</option>
                             <option>Site selection or feasibility</option>
+                            <option>Network planning or augmentation</option>
                             <option>Connection enquiry</option>
                             <option>Application or GPS negotiation</option>
                             <option>Design or model submission</option>

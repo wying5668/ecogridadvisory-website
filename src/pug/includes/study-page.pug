@@ -10,7 +10,7 @@ html(lang="en-AU")
         meta(name="description" content=study.intro)
         link(rel="canonical" href=canonical)
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=8")
+        link(rel="stylesheet" href="css/styles.css?v=9")
         meta(name="theme-color" content="#082f3e")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
@@ -34,7 +34,7 @@ html(lang="en-AU")
         main#main
             .study-hero
                 svg.field(viewBox="0 0 540 340" fill="none" aria-hidden="true" preserveAspectRatio="none")
-                    - const variant = studies.indexOf(study)
+                    - const variant = studies.indexOf(study) % 4
                     each i in Array.from({length: 26}, (_,n)=>n)
                         path(d='M0 '+(135+i*7)+' C190 '+(350-i*14)+' 265 '+(-175+i*19+variant*18)+' 540 '+(65+i*8) stroke="#83efd3" stroke-width="1.2" opacity=(0.2+i/48))
                 .wrap
@@ -66,11 +66,10 @@ html(lang="en-AU")
                 .wrap
                     h2 Other engineering services
                     .other-studies
-                        each item in studies
-                            if item !== study
-                                a(href=item.key+'.html')
-                                    span= item.title
-                                    +arrow()
+                        each key in study.related
+                            a(href=key+'.html')
+                                span= studyByKey[key].title
+                                +arrow()
         footer
             .wrap.bar
                 +brand('index.html')

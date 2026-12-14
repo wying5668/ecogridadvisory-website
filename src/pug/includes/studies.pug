@@ -1,20 +1,44 @@
 -
+    const studyGroups = [
+        { key: 'planning', title: 'Connection & network planning', keys: ['connection-point-selection', 'transmission-planning', 'network-impact', 'protection-coordination'] },
+        { key: 'performance', title: 'Plant performance & modelling', keys: ['harmonic-analysis', 'small-signal-modelling', 'transformer-energisation', 'power-system-modelling'] },
+        { key: 'commissioning', title: 'Commissioning & technical review', keys: ['hold-point-testing-r2-validation', 'technical-review'] }
+    ];
     const studies = [
         {
-            key: 'protection-coordination',
-            title: 'Protection coordination & fault studies',
-            topic: 'Protection coordination',
-            icon: 'M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5L12 2Z M7 12h2.8l1.6-4 2.2 8 1.4-4h2',
-            intro: 'Check relay sensitivity, grading and fault clearance for new connections and existing feeders.',
-            question: 'Will the right breaker open first?',
-            answer: 'Adding a battery or generator can change the current seen by each relay. We trace the supply paths to each fault and assess which device should operate first, what provides backup and which sources can continue feeding the fault.',
+            key: 'connection-point-selection',
+            title: 'Connection point selection',
+            topic: 'Connection point selection',
+            icon: 'M12 22s7-7 7-13a7 7 0 0 0-14 0c0 6 7 13 7 13Z M15 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+            intro: 'Compare substations, feeders and line connections before committing to a site or starting a connection enquiry.',
+            question: 'Which connection point should we pursue?',
+            answer: 'The nearest line may have little room for export or require a major upgrade. We compare feasible points of connection (PoCs) against the power you need, when you need it and how the site will operate.',
             items: [
-                ['Fault levels and sensitivity', 'Compare phase and earth faults under the nominated network conditions, with the plant connected and disconnected. Check pickup against the current at each protection CT.'],
-                ['Relay and recloser grading', 'Review phase, earth, sensitive earth and negative-sequence elements where fitted. Compare time-current curves and distinguish relay operating time from breaker interruption.'],
-                ['Fault clearance and equipment duty', 'Review primary and backup trip paths, bypass arrangements and residual infeed. Where breaker data and equipment ratings are available, assess clearing time and thermal duty.']
+                ['Shortlist credible options', 'Map candidate sites against nearby substations, feeders and transmission lines. Compare voltage levels, indicative route lengths, potential connection arrangements and the scope of new works.'],
+                ['Test import and export capability', 'Check thermal loading, voltage constraints, fault levels and system strength using the available network data. For storage, test both charging and discharge. For a large load, compare the first stage with ultimate demand.'],
+                ['Decide what to take to the network', 'Rank the options by usable capacity, likely network works, staging and delivery risk. Identify which assumptions could change the ranking and what the network operator needs to confirm.']
             ],
-            outputs: ['Fault-location tables showing device currents and operating factors', 'Time-current curves, grading intervals and a proposed settings schedule', 'Protection responsibilities, trip matrix and departures for network review'],
-            request: 'Include the network voltage, proposed plant size and protection concern. Identify any available single-line diagram and relay settings.'
+            outputs: ['A map and shortlist of candidate connection points', 'An options table showing constraints, indicative works and staging risks', 'A preferred option and questions for the network enquiry'],
+            request: 'Share the site or search area, target import and export in MW, timing and any connection points you are already considering.',
+            related: ['network-impact', 'transmission-planning', 'harmonic-analysis']
+        },
+        {
+            key: 'transmission-planning',
+            title: 'Transmission network planning',
+            topic: 'Transmission planning',
+            icon: 'M2 7h20M5 4h14M9 12h6M5 22 11 2h2l6 20M7 17l9 4M17 17l-9 4M3 7v3m18-3v3',
+            intro: 'Assess transfer capability using AC contingency analysis (ACCC), P-V and Q-V curves, transient stability limits and critical clearing time (CCT).',
+            question: 'What limits transfer across the network?',
+            answer: 'A transfer that is feasible with all circuits in service can become constrained after an outage or a fault. We test a range of dispatch and demand patterns, identify the limiting event and quantify how much transfer each proposed remedy restores.',
+            items: [
+                ['AC contingency analysis (ACCC)', 'Set up the transfer direction, dispatch pattern, monitored assets and contingency list in PSS®E. Screen N-1 outages and agreed outage combinations for thermal overloads and voltage violations. Check the governing cases individually.'],
+                ['Voltage stability and reactive margin', 'Use power-voltage (P-V) curves to estimate transfer headroom and reactive power-voltage (Q-V) curves to assess reactive margin at weak buses. Test how generator limits, tap positions and reactive support change the result.'],
+                ['Transient limits and critical clearing time', 'Vary pre-fault transfer in time-domain simulations to locate the transient stability limit. For selected faults at a fixed transfer, bracket the critical clearing time (CCT) and compare it with the protection and breaker clearing sequence.'],
+                ['Compare planning options', 'Assess how reinforcement, reactive support, changes in dispatch or a runback scheme affect the limiting cases. Report the transfer limit for each operating condition and the contingency that sets it.']
+            ],
+            outputs: ['A transfer capability table by dispatch, outage and limiting event', 'ACCC results, P-V and Q-V curves and reactive margins', 'Transient response plots, CCT bounds and a comparison of planning options'],
+            request: 'Identify the transfer corridor, proposed MW change, planning horizon and relevant outages. Let us know which load flow and dynamic models are available.',
+            related: ['network-impact', 'small-signal-modelling', 'protection-coordination']
         },
         {
             key: 'network-impact',
@@ -30,7 +54,76 @@
                 ['Compare practical options', 'Compare staged connection, network reinforcement and changes in plant output after an outage. Show how much capacity each option releases and when the constraint still applies.']
             ],
             outputs: ['A study case register with demand and dispatch assumptions', 'Before-and-after voltage and equipment loading tables', 'Limiting conditions and the effect of proposed mitigations'],
-            request: 'Include the location, connection voltage, import and export MW, and the capacity or operating constraint under review.'
+            request: 'Include the location, connection voltage, import and export MW, and the capacity or operating constraint under review.',
+            related: ['connection-point-selection', 'transmission-planning', 'harmonic-analysis']
+        },
+        {
+            key: 'protection-coordination',
+            title: 'Protection coordination & fault studies',
+            topic: 'Protection coordination',
+            icon: 'M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5L12 2Z M7 12h2.8l1.6-4 2.2 8 1.4-4h2',
+            intro: 'Check relay sensitivity, grading and fault clearance for new connections and existing feeders.',
+            question: 'Will the right breaker open first?',
+            answer: 'Adding a battery or generator can change the current seen by each relay. We trace the supply paths to each fault and assess which device should operate first, what provides backup and which sources can continue feeding the fault.',
+            items: [
+                ['Fault levels and sensitivity', 'Compare phase and earth faults under the nominated network conditions, with the plant connected and disconnected. Check pickup against the current at each protection CT.'],
+                ['Relay and recloser grading', 'Review phase, earth, sensitive earth and negative-sequence elements where fitted. Compare time-current curves and distinguish relay operating time from breaker interruption.'],
+                ['Fault clearance and equipment duty', 'Review primary and backup trip paths, bypass arrangements and residual infeed. Where breaker data and equipment ratings are available, assess clearing time and thermal duty.']
+            ],
+            outputs: ['Fault-location tables showing device currents and operating factors', 'Time-current curves, grading intervals and a proposed settings schedule', 'Protection responsibilities, trip matrix and departures for network review'],
+            request: 'Include the network voltage, proposed plant size and protection concern. Identify any available single-line diagram and relay settings.',
+            related: ['transformer-energisation', 'network-impact', 'technical-review']
+        },
+        {
+            key: 'harmonic-analysis',
+            title: 'Harmonic analysis & power quality',
+            topic: 'Harmonics & power quality',
+            icon: 'M2 12h20M2 12c3-13 7-13 10 0s7 13 10 0M2 12c1.5-5 3.5-5 5 0s3.5 5 5 0 3.5-5 5 0 3.5 5 5 0',
+            intro: 'Use impedance scans and harmonic studies to locate resonances, assess distortion and compare filter options.',
+            question: 'Will the connection amplify existing harmonics?',
+            answer: 'Cables, capacitor banks and filters can shift a network resonance. We study how the proposed plant changes the impedance at the connection point and how that affects both background distortion and emissions from the site.',
+            items: [
+                ['Establish the harmonic inputs', 'Review the network impedance envelopes, measured background distortion, equipment emission spectra and the limits allocated to the site. Identify which input uncertainties matter most.'],
+                ['Scan for resonance', 'Run frequency scans with and without the plant. Compare network outages, cable configurations, plant stages and filter switching states to identify resonances close to significant harmonic orders.'],
+                ['Assess emissions and filter options', 'Compare individual harmonic voltages and total harmonic distortion with the agreed criteria. Test changes to filter tuning, damping or plant configuration against the limiting cases.']
+            ],
+            outputs: ['Frequency scans and impedance plots for the critical configurations', 'Distortion by harmonic order and comparison with the site allocation', 'Filter options and assumptions for supplier confirmation'],
+            request: 'Include the connection voltage, plant type, cable arrangement and any available harmonic limits, impedance data or equipment spectra.',
+            related: ['connection-point-selection', 'transformer-energisation', 'power-system-modelling']
+        },
+        {
+            key: 'small-signal-modelling',
+            title: 'Small-signal modelling & stability',
+            topic: 'Small-signal modelling',
+            icon: 'M2 12h20M2 12c1.8-13 4.2-13 6 0s4.2 8 6 0 3.2-4 4.5 0 2.5 2 3.5 0',
+            intro: 'Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis.',
+            question: 'Which controls are contributing to the oscillation?',
+            answer: 'An oscillation measured at one plant may involve equipment elsewhere on the network. We compare modes across operating points and check whether the model can reproduce the frequency and damping seen in the field.',
+            items: [
+                ['Build the small-signal model', 'Establish a steady operating point and linearise the available plant, control and network models. Identify control loops or supplier models that cannot be represented directly.'],
+                ['Identify the participating equipment', 'Use eigenvalue analysis to calculate modal frequency and damping. Examine mode shapes and participation factors to identify the machines, converters and control states most closely associated with each mode.'],
+                ['Test practical changes', 'Vary dispatch, network strength and control parameters to test sensitivity. Compare promising options with time-domain simulations and available disturbance records before recommending changes for supplier review.']
+            ],
+            outputs: ['A model and operating-point register with key assumptions', 'Eigenvalue plots, mode shapes, damping ratios and participation factors', 'A comparison of mitigation options and time-domain checks'],
+            request: 'Describe the oscillation or planning concern, operating point and available dynamic models, control data or event recordings.',
+            related: ['power-system-modelling', 'transmission-planning', 'hold-point-testing-r2-validation']
+        },
+        {
+            key: 'transformer-energisation',
+            title: 'Transformer energisation studies',
+            topic: 'Transformer energisation',
+            icon: 'M2 12h3M19 12h3M13 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M21 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M7 3h10M7 21h10',
+            intro: 'Model magnetising inrush, voltage dips and switching transients to assess how to energise a transformer.',
+            question: 'How will the network respond when the breaker closes?',
+            answer: 'The same transformer can produce very different inrush currents from one switching event to the next. We use electromagnetic transient (EMT) studies to assess the range of credible outcomes at the transformer and the connection point.',
+            items: [
+                ['Represent the transformer and supply', 'Review the core saturation data, winding connections, source strength, cables and switching arrangement. Identify where assumptions about residual flux or breaker pole timing affect the study.'],
+                ['Test the energisation sequence', 'Vary the point on wave at closing, residual flux and system conditions. Track inrush current, the depth and duration of voltage dips and recovery at nearby buses. Check sympathetic inrush where other transformers are already energised.'],
+                ['Compare switching options', 'Compare energisation sequences, controlled switching and other practical measures. Check the limiting waveforms against the agreed voltage criteria and flag cases for detailed protection review.']
+            ],
+            outputs: ['An EMT case list with transformer and switching assumptions', 'Inrush and voltage waveforms with the limiting conditions identified', 'A comparison of energisation sequences and mitigation options'],
+            request: 'Share the transformer rating, supply arrangement and intended switching sequence. List any available saturation data and network voltage limits.',
+            related: ['protection-coordination', 'harmonic-analysis', 'transmission-planning']
         },
         {
             key: 'power-system-modelling',
@@ -46,12 +139,31 @@
                 ['Independent replay', 'Check connectivity, equipment data, switching states and measurement terminals against network records. Compare selected automated results with manual runs and explain any differences.']
             ],
             outputs: ['A working model or model comparison with the agreed changes identified', 'Reusable case inputs, scripts and consistent result tables', 'Replay instructions and checks for future model revisions'],
-            request: 'Tell us which software and version you use, the study you repeat and the result or report you want to produce.'
+            request: 'Tell us which software and version you use, the study you repeat and the result or report you want to produce.',
+            related: ['small-signal-modelling', 'hold-point-testing-r2-validation', 'technical-review']
+        },
+        {
+            key: 'hold-point-testing-r2-validation',
+            title: 'Hold point testing & R2 model validation',
+            topic: 'Hold points & R2 validation',
+            icon: 'M5 2h14v20H5zM9 6h6M8 13h2l2-4 2 7 1-3h2M8 18h4',
+            intro: 'Plan commissioning tests, support site teams and compare measured plant responses with the submitted models.',
+            question: 'What evidence is needed at the next hold point?',
+            answer: 'A commissioning test can answer several performance questions if the operating point, recordings and controls are agreed in advance. We work with the site team and equipment supplier to plan each hold point and use the results for R2 model validation.',
+            items: [
+                ['Prepare the commissioning test plan', 'Map the agreed generator performance standards (GPS) to test procedures, plant output levels, operating conditions and acceptance criteria. Specify the channels, sampling rates and timing references needed to replay the tests.'],
+                ['Support hold point testing', 'Support the site team during testing and review the recordings at each stage. Check that the plant reached the agreed conditions, document departures and identify repeat tests before preparing evidence for network review.'],
+                ['Validate the R2 models', 'Reproduce the site conditions and test inputs in the relevant RMS and EMT models. Overlay measured and simulated voltage, active power and reactive power to compare response delay, overshoot, settling and steady-state error.'],
+                ['Resolve discrepancies with the supplier', 'Check time alignment, controller versions and parameter records before proposing model calibration. Replay affected tests and check the revised model against other recordings to confirm the change is consistent.']
+            ],
+            outputs: ['A hold point test plan and measurement schedule', 'Test results mapped to GPS requirements and outstanding actions', 'R2 validation overlays, model changes and evidence for network review'],
+            request: 'Tell us your next hold point, test dates, plant type and model versions. Identify any available test plan, GPS or site recordings.',
+            related: ['technical-review', 'power-system-modelling', 'small-signal-modelling']
         },
         {
             key: 'technical-review',
             title: 'Technical review & network submissions',
-            topic: 'Technical review and submissions',
+            topic: 'Technical review',
             icon: 'M5 2h10l4 4v16H5Z M14 2v6h5 M8 11h5 M8 16l2.5 2.5L16 13',
             intro: 'Review performance standards, models and commissioning evidence before the next network submission.',
             question: 'What is needed for the next submission?',
@@ -62,9 +174,11 @@
                 ['Prepare the response', 'Link each network comment to a study result, drawing or commissioning record. Identify where a supplier needs to correct a model, where a test is missing and where the parties need to agree on a way forward.']
             ],
             outputs: ['A prioritised technical review and study scope', 'A comment-response register with evidence and responsibilities', 'Targeted report, settings table and schematic updates within the agreed scope'],
-            request: 'Include the project stage, document types, review deadline and the main questions raised by the network or your project team.'
+            request: 'Include the project stage, document types, review deadline and the main questions raised by the network or your project team.',
+            related: ['hold-point-testing-r2-validation', 'protection-coordination', 'power-system-modelling']
         }
     ];
+    const studyByKey = Object.fromEntries(studies.map(item => [item.key, item]));
 mixin studyIcon(item)
     svg.study-icon(width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
         path(d=item.icon)

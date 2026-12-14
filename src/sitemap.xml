@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://www.ecogridadvisory.com.au/</loc></url>
-    <url><loc>https://www.ecogridadvisory.com.au/protection-coordination</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/connection-point-selection</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/transmission-planning</loc></url>
     <url><loc>https://www.ecogridadvisory.com.au/network-impact</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/protection-coordination</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/harmonic-analysis</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/small-signal-modelling</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/transformer-energisation</loc></url>
     <url><loc>https://www.ecogridadvisory.com.au/power-system-modelling</loc></url>
+    <url><loc>https://www.ecogridadvisory.com.au/hold-point-testing-r2-validation</loc></url>
     <url><loc>https://www.ecogridadvisory.com.au/technical-review</loc></url>
 </urlset>

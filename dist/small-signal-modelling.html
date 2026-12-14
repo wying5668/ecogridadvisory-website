@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Small-signal modelling &amp; stability | EcoGrid Advisory</title>
+        <meta name="description" content="Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis." />
+        <link rel="canonical" href="https://www.ecogridadvisory.com.au/small-signal-modelling" />
+        <link rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml" />
+        <link rel="stylesheet" href="css/styles.css?v=9" />
+        <meta name="theme-color" content="#082f3e" />
+        <meta property="og:site_name" content="EcoGrid Advisory" />
+        <meta property="og:locale" content="en_AU" />
+        <meta property="og:title" content="Small-signal modelling &amp; stability" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.ecogridadvisory.com.au/small-signal-modelling" />
+        <meta property="og:description" content="Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis." />
+        <meta property="og:image" content="https://www.ecogridadvisory.com.au/assets/site/social.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">
+            { "@context": "https://schema.org", "@type": "Service", "url": "https://www.ecogridadvisory.com.au/small-signal-modelling", "name": "Small-signal modelling & stability", "description": "Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis.", "provider": { "@type": "Organization", "name": "EcoGrid Advisory", "url": "https://www.ecogridadvisory.com.au/" }, "areaServed": "Australian National Electricity Market" }
+        </script>
+    </head>
+    <body class="study">
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-head">
+            <div class="wrap bar">
+                <a class="brand" href="index.html" aria-label="EcoGrid Advisory home"><img src="assets/site/ecogrid-advisory.svg" width="283" height="65" alt="EcoGrid Advisory" /></a>
+                <a class="text-link back" href="index.html#engineering">
+                    <svg class="arrow west" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                    All studies
+                </a>
+                <a class="btn dark study-contact" href="index.html?study=small-signal-modelling#contact">
+                    Discuss a study
+                    <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                </a>
+            </div>
+        </header>
+        <main id="main">
+            <div class="study-hero">
+                <svg class="field" viewBox="0 0 540 340" fill="none" aria-hidden="true" preserveAspectRatio="none">
+                    <path d="M0 135 C190 350 265 -157 540 65" stroke="#83efd3" stroke-width="1.2" opacity="0.2"></path>
+                    <path d="M0 142 C190 336 265 -138 540 73" stroke="#83efd3" stroke-width="1.2" opacity="0.22083333333333335"></path>
+                    <path d="M0 149 C190 322 265 -119 540 81" stroke="#83efd3" stroke-width="1.2" opacity="0.24166666666666667"></path>
+                    <path d="M0 156 C190 308 265 -100 540 89" stroke="#83efd3" stroke-width="1.2" opacity="0.2625"></path>
+                    <path d="M0 163 C190 294 265 -81 540 97" stroke="#83efd3" stroke-width="1.2" opacity="0.2833333333333333"></path>
+                    <path d="M0 170 C190 280 265 -62 540 105" stroke="#83efd3" stroke-width="1.2" opacity="0.3041666666666667"></path>
+                    <path d="M0 177 C190 266 265 -43 540 113" stroke="#83efd3" stroke-width="1.2" opacity="0.325"></path>
+                    <path d="M0 184 C190 252 265 -24 540 121" stroke="#83efd3" stroke-width="1.2" opacity="0.3458333333333333"></path>
+                    <path d="M0 191 C190 238 265 -5 540 129" stroke="#83efd3" stroke-width="1.2" opacity="0.3666666666666667"></path>
+                    <path d="M0 198 C190 224 265 14 540 137" stroke="#83efd3" stroke-width="1.2" opacity="0.3875"></path>
+                    <path d="M0 205 C190 210 265 33 540 145" stroke="#83efd3" stroke-width="1.2" opacity="0.4083333333333333"></path>
+                    <path d="M0 212 C190 196 265 52 540 153" stroke="#83efd3" stroke-width="1.2" opacity="0.4291666666666667"></path>
+                    <path d="M0 219 C190 182 265 71 540 161" stroke="#83efd3" stroke-width="1.2" opacity="0.45"></path>
+                    <path d="M0 226 C190 168 265 90 540 169" stroke="#83efd3" stroke-width="1.2" opacity="0.4708333333333333"></path>
+                    <path d="M0 233 C190 154 265 109 540 177" stroke="#83efd3" stroke-width="1.2" opacity="0.4916666666666667"></path>
+                    <path d="M0 240 C190 140 265 128 540 185" stroke="#83efd3" stroke-width="1.2" opacity="0.5125"></path>
+                    <path d="M0 247 C190 126 265 147 540 193" stroke="#83efd3" stroke-width="1.2" opacity="0.5333333333333333"></path>
+                    <path d="M0 254 C190 112 265 166 540 201" stroke="#83efd3" stroke-width="1.2" opacity="0.5541666666666667"></path>
+                    <path d="M0 261 C190 98 265 185 540 209" stroke="#83efd3" stroke-width="1.2" opacity="0.575"></path>
+                    <path d="M0 268 C190 84 265 204 540 217" stroke="#83efd3" stroke-width="1.2" opacity="0.5958333333333333"></path>
+                    <path d="M0 275 C190 70 265 223 540 225" stroke="#83efd3" stroke-width="1.2" opacity="0.6166666666666667"></path>
+                    <path d="M0 282 C190 56 265 242 540 233" stroke="#83efd3" stroke-width="1.2" opacity="0.6375"></path>
+                    <path d="M0 289 C190 42 265 261 540 241" stroke="#83efd3" stroke-width="1.2" opacity="0.6583333333333333"></path>
+                    <path d="M0 296 C190 28 265 280 540 249" stroke="#83efd3" stroke-width="1.2" opacity="0.6791666666666667"></path>
+                    <path d="M0 303 C190 14 265 299 540 257" stroke="#83efd3" stroke-width="1.2" opacity="0.7"></path>
+                    <path d="M0 310 C190 0 265 318 540 265" stroke="#83efd3" stroke-width="1.2" opacity="0.7208333333333334"></path>
+                </svg>
+                <div class="wrap">
+                    <div class="eyebrow">Engineering services</div>
+                    <h1>Small-signal modelling &amp; stability</h1>
+                    <p>Identify poorly damped modes and the controls involved using eigenvalue, modal and participation factor analysis.</p>
+                </div>
+            </div>
+            <div class="wrap study-content">
+                <article>
+                    <h2>Which controls are contributing to the oscillation?</h2>
+                    <p>An oscillation measured at one plant may involve equipment elsewhere on the network. We compare modes across operating points and check whether the model can reproduce the frequency and damping seen in the field.</p>
+                    <section>
+                        <span aria-hidden="true">01</span>
+                        <div>
+                            <h3>Build the small-signal model</h3>
+                            <p>Establish a steady operating point and linearise the available plant, control and network models. Identify control loops or supplier models that cannot be represented directly.</p>
+                        </div>
+                    </section>
+                    <section>
+                        <span aria-hidden="true">02</span>
+                        <div>
+                            <h3>Identify the participating equipment</h3>
+                            <p>Use eigenvalue analysis to calculate modal frequency and damping. Examine mode shapes and participation factors to identify the machines, converters and control states most closely associated with each mode.</p>
+                        </div>
+                    </section>
+                    <section>
+                        <span aria-hidden="true">03</span>
+                        <div>
+                            <h3>Test practical changes</h3>
+                            <p>Vary dispatch, network strength and control parameters to test sensitivity. Compare promising options with time-domain simulations and available disturbance records before recommending changes for supplier review.</p>
+                        </div>
+                    </section>
+                </article>
+                <aside>
+                    <svg class="study-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M2 12c1.8-13 4.2-13 6 0s4.2 8 6 0 3.2-4 4.5 0 2.5 2 3.5 0"></path></svg>
+                    <h2>Typical deliverables</h2>
+                    <ul>
+                        <li>A model and operating-point register with key assumptions</li>
+                        <li>Eigenvalue plots, mode shapes, damping ratios and participation factors</li>
+                        <li>A comparison of mitigation options and time-domain checks</li>
+                    </ul>
+                    <h3>To scope your study</h3>
+                    <p>Describe the oscillation or planning concern, operating point and available dynamic models, control data or event recordings.</p>
+                    <a class="btn dark" href="index.html?study=small-signal-modelling#contact">
+                        Discuss this study
+                        <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                    </a>
+                    <a class="mail" href="mailto:info@ecogridadvisory.com.au">info@ecogridadvisory.com.au</a>
+                </aside>
+            </div>
+            <div class="related">
+                <div class="wrap">
+                    <h2>Other engineering services</h2>
+                    <div class="other-studies">
+                        <a href="power-system-modelling.html">
+                            <span>Power system models &amp; automation</span>
+                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                        <a href="transmission-planning.html">
+                            <span>Transmission network planning</span>
+                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                        <a href="hold-point-testing-r2-validation.html">
+                            <span>Hold point testing &amp; R2 model validation</span>
+                            <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="wrap bar">
+                <a class="brand" href="index.html" aria-label="EcoGrid Advisory home"><img src="assets/site/ecogrid-advisory.svg" width="283" height="65" alt="EcoGrid Advisory" /></a>
+                <small>© EcoGrid Advisory · Melbourne, Victoria, Australia</small>
+                <a class="text-link" href="index.html#services">
+                    Services
+                    <svg class="arrow" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                </a>
+            </div>
+        </footer>
+    </body>
+</html>

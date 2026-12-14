@@ -6,11 +6,11 @@ html(lang="en-AU")
         meta(charset="utf-8")
         meta(name="viewport" content="width=device-width, initial-scale=1")
         title EcoGrid Advisory | Grid Connection & Power System Advice
-        meta(name="description" content="Melbourne-based grid connection advice, protection coordination and network impact studies for battery storage, renewables and large loads across Australia’s NEM.")
+        meta(name="description" content="Grid connection point selection, transmission planning, power system studies, protection, commissioning and R2 model validation across Australia’s NEM.")
         meta(name="theme-color" content="#082f3e")
         link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=8")
+        link(rel="stylesheet" href="css/styles.css?v=9")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
         meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
@@ -23,7 +23,7 @@ html(lang="en-AU")
         meta(name="twitter:card" content="summary_large_image")
         script(type="application/ld+json").
             {"@context":"https://schema.org","@type":"Organization","name":"EcoGrid Advisory","url":"https://www.ecogridadvisory.com.au/","email":"info@ecogridadvisory.com.au","logo":"https://www.ecogridadvisory.com.au/assets/site/ecogrid-advisory.svg","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"VIC","addressCountry":"AU"}}
-        script(type="application/ld+json")!= JSON.stringify({"@context":"https://schema.org","@type":"ItemList",itemListElement:services.concat(studies.map(s=>({title:s.title,summary:s.intro}))).map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.summary,provider:{"@type":"Organization",name:"EcoGrid Advisory",url:"https://www.ecogridadvisory.com.au/"},areaServed:"Australian National Electricity Market"}}))})
+        script(type="application/ld+json")!= JSON.stringify({"@context":"https://schema.org","@type":"ItemList",itemListElement:services.concat(studies.map(s=>({title:s.title,summary:s.intro,page:"https://www.ecogridadvisory.com.au/"+s.key}))).map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.summary,...(s.page?{url:s.page}:{}),provider:{"@type":"Organization",name:"EcoGrid Advisory",url:"https://www.ecogridadvisory.com.au/"},areaServed:"Australian National Electricity Market"}}))})
         script(src="js/scripts.js?v=4" defer)
     body#top
         a.skip(href="#main") Skip to content
@@ -84,7 +84,7 @@ html(lang="en-AU")
                     .eyebrow Services
                     .services-head
                         h2#services-title How we can help
-                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=9" download aria-label="Download our capability statement (PDF)")
+                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=10" download aria-label="Download our capability statement (PDF)")
                             svg(width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
                                 path(d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4")
                             | Capability statement
@@ -109,6 +109,9 @@ html(lang="en-AU")
                                     ul
                                         each output in item.outputs
                                             li= output
+                                    a.text-link.study-more(href=item.study+'.html')
+                                        = studyByKey[item.study].title
+                                        +arrow()
                                     p.hint= item.request
                                     a.btn.dark.choose(href="#contact" data-topic=item.title) Discuss your project
                                         +arrow('ne')
@@ -123,21 +126,27 @@ html(lang="en-AU")
                 .wrap
                     .eyebrow Engineering services
                     h2#engineering-title Studies &amp; technical support
-                    .study-directory
-                        each item in studies
-                            a.study-link(href=item.key+'.html')
-                                +studyIcon(item)
-                                div
-                                    h3= item.title
-                                    p= item.intro
-                                +arrow()
+                    each group, i in studyGroups
+                        section.study-group(id=group.key aria-labelledby=group.key+'-title')
+                            h3(id=group.key+'-title')
+                                span(aria-hidden="true")= '0'+(i+1)
+                                = group.title
+                            .study-directory
+                                each key in group.keys
+                                    - const item = studyByKey[key]
+                                    a.study-link(href=item.key+'.html')
+                                        +studyIcon(item)
+                                        div
+                                            h4= item.title
+                                            p= item.intro
+                                        +arrow()
             section.section.expertise#capabilities(aria-labelledby="expertise-title")
                 .wrap.split#expertise
                     div
                         .eyebrow Technical expertise
                         h2#expertise-title Power system studies &amp; review
                         p We help you decide which studies to run, what to ask the equipment supplier and how to demonstrate plant performance to the network. We also investigate problems that emerge after commissioning.
-                        a.text-link(href="#contact" data-enquiry="Technical review and submissions") Discuss a technical review
+                        a.text-link(href="#contact" data-enquiry=studyByKey['technical-review'].topic) Discuss a technical review
                             +arrow('ne')
                     .topics
                         each skill, i in skills
@@ -240,13 +249,17 @@ html(lang="en-AU")
                             option(data-hint="Include the site, proposed export and charging limits, connection voltage and any network advice.") Sub-5 MW grid connection
                             each service in services
                                 option= service.title
-                            each study in studies
-                                option(data-key=study.key data-hint=study.request)= study.topic
+                            each group in studyGroups
+                                optgroup(label=group.title)
+                                    each key in group.keys
+                                        - const study = studyByKey[key]
+                                        option(data-key=study.key data-hint=study.request)= study.topic
                             option Technical due diligence
                         label(for="stage") Project stage
                         select#stage
                             option(value="") Select a stage (optional)
                             option Site selection or feasibility
+                            option Network planning or augmentation
                             option Connection enquiry
                             option Application or GPS negotiation
                             option Design or model submission

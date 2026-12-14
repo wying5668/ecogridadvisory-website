@@ -380,6 +380,15 @@ h2, h3 {
   color: white;
 }
 
+.expertise .text-link {
+  margin-top: 18px;
+  color: var(--mint);
+}
+
+.expertise .text-link:hover {
+  color: white;
+}
+
 .hero .text-link:hover, .contact .text-link:hover, .mail:hover {
   color: var(--mint);
 }
@@ -505,18 +514,29 @@ h2, h3 {
   max-width: 17ch;
 }
 
-.about .distribution {
+.about .experience-area {
   border-left: 2px solid #08a486;
   padding-left: 22px;
   margin-top: 34px;
 }
 
-.distribution h3 {
-  font-size: 1.22rem;
-  margin-bottom: 8px;
+.experience-area {
+  scroll-margin-top: 28px;
 }
 
-.about .distribution + .distribution {
+.experience-area h3 {
+  font-size: 1.22rem;
+  margin-bottom: 8px;
+  text-wrap: balance;
+}
+
+.experience-area p {
+  font-size: 1rem;
+  line-height: 1.62;
+  text-wrap: pretty;
+}
+
+.about .experience-area + .experience-area {
   margin-top: 24px;
 }
 
@@ -598,7 +618,7 @@ h2, h3 {
   text-wrap: pretty;
 }
 
-@media (min-width: 1101px) and (min-height: 1020px) {
+@media (min-width: 1101px) and (min-height: 1290px) {
   .about .background {
     position: sticky;
     top: calc(var(--header) + 36px);
@@ -619,7 +639,7 @@ h2, h3 {
     grid-template-columns: 1fr;
     gap: 4px;
   }
-  .about .distribution {
+  .about .experience-area {
     margin-top: 24px;
     padding-left: 16px;
   }

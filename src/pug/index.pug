@@ -10,7 +10,7 @@ html(lang="en-AU")
         meta(name="theme-color" content="#082f3e")
         link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=7")
+        link(rel="stylesheet" href="css/styles.css?v=8")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
         meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
@@ -84,7 +84,7 @@ html(lang="en-AU")
                     .eyebrow Services
                     .services-head
                         h2#services-title How we can help
-                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=8" download aria-label="Download our capability statement (PDF)")
+                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=9" download aria-label="Download our capability statement (PDF)")
                             svg(width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
                                 path(d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4")
                             | Capability statement
@@ -136,7 +136,9 @@ html(lang="en-AU")
                     div
                         .eyebrow Technical expertise
                         h2#expertise-title Power system studies &amp; review
-                        p We help you scope the studies needed at each stage, from the first connection enquiry through R1 model submission and R2 validation.
+                        p We help you decide which studies to run, what to ask the equipment supplier and how to demonstrate plant performance to the network. We also investigate problems that emerge after commissioning.
+                        a.text-link(href="#contact" data-enquiry="Technical review and submissions") Discuss a technical review
+                            +arrow('ne')
                     .topics
                         each skill, i in skills
                             details(open=i===0)
@@ -157,19 +159,21 @@ html(lang="en-AU")
                     .background#about
                         .eyebrow About EcoGrid
                         h2#about-title From HVDC research to data centre connections
-                        p EcoGrid Advisory is a Melbourne-based power system consultancy. Our principal engineer has worked with network operators, equipment manufacturers (OEMs) and developers on planning, grid connections and day-to-day operating issues.
-                        p That experience spans consulting, controller development, factory and site acceptance testing (FAT and SAT), commissioning and incident investigation.
-                        .distribution
-                            h3 Sub-5 MW connection studies
-                            p For a battery on a distribution feeder, we check how much it can export when local demand is low and how much it can draw when the feeder is heavily loaded.
-                        .distribution
-                            h3 Electricity rules &amp; regulation
-                            p Our principal engineer contributed to consultations on grid access standards under the National Electricity Rules and served on an AEMO task force implementing new system strength rules.
+                        p EcoGrid Advisory is a Melbourne-based power system consultancy. Our principal engineer holds a PhD in electrical and electronic engineering and has worked for consultancies, equipment manufacturers (OEMs) and both transmission and distribution network operators.
+                        .experience-area#network-planning
+                            h3 Network planning &amp; technical assurance
+                            p In previous network roles, our principal engineer led a team of eight engineers, negotiated generator performance standards and signed off on connection studies. Planning work included assessing network upgrades and designing schemes to reduce generation after an outage.
+                        .experience-area#industry-reform
+                            h3 Industry &amp; regulatory reform
+                            p Our principal engineer served on an AEMO task force implementing system strength rules and contributed to consultations on access standards under the National Electricity Rules. Further contributions covered the Connection Reform Initiative, R1 model submissions and technical requirements for grid-forming inverters and large flexible loads.
+                        .experience-area#operational-support
+                            h3 Advanced engineering &amp; operational support
+                            p Past work includes developing microgrid controls and investigating oscillations during commissioning of a static var compensator. We compare field recordings with simulations to explain how the controls responded and what to test next.
                         a.text-link(href="#contact") Talk to EcoGrid
                             +arrow('ne')
                     .career
                         h3 Project experience
-                        p Our principal engineer’s experience spans proposed and operating projects, from early connection studies to commissioning and incident investigation.
+                        p Selected work by our principal engineer across research, equipment supply, consulting and network operations.
                         ol.timeline
                             li
                                 span 2006
@@ -185,7 +189,7 @@ html(lang="en-AU")
                                 span 2015–16
                                 div
                                     h4 Microgrid controls
-                                    p Developed a controller to coordinate batteries and manage transitions between grid-connected and islanded operation.
+                                    p Co-developed a battery controller and tested how a microgrid could start without grid supply, run as an island and reconnect.
                             li
                                 span 2016 event
                                 div
@@ -197,15 +201,20 @@ html(lang="en-AU")
                                     h4 Wind farm commissioning
                                     p Led grid commissioning for two stages of a South Australian wind farm and resolved a voltage control issue across three stages sharing one connection point.
                             li
+                                span 2018–19
+                                div
+                                    h4 OEM engineering &amp; consulting
+                                    p Compared wind and solar plant models in PSCAD and PSS®E and worked with network engineers to agree on performance standards.
+                            li
                                 span 2019–24
                                 div
                                     h4 Network planning and connections
-                                    p Assessed generation and storage connections, negotiated performance standards and checked plant models against commissioning tests.
+                                    p Reviewed system strength assessments, checked R2 models against commissioning records and coordinated voltage control across neighbouring solar farms.
                             li
                                 span From 2025
                                 div
                                     h4 Transmission connections
-                                    p Reviewed utility-scale battery and wind projects for system strength, fault ride-through and interactions between inverter controls.
+                                    p Reviewed wide-area simulations of wind and battery projects to assess fault ride-through and interactions between inverter controls in weak grids.
                             li
                                 span Today
                                 div

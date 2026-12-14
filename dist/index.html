@@ -8,7 +8,7 @@
         <meta name="theme-color" content="#082f3e" />
         <link rel="canonical" href="https://www.ecogridadvisory.com.au/" />
         <link rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml" />
-        <link rel="stylesheet" href="css/styles.css?v=4" />
+        <link rel="stylesheet" href="css/styles.css?v=5" />
         <meta property="og:site_name" content="EcoGrid Advisory" />
         <meta property="og:locale" content="en_AU" />
         <meta property="og:title" content="Grid connection &amp; power system advice | EcoGrid Advisory" />
@@ -48,7 +48,7 @@
                     <a href="#services">Services</a>
                     <a href="#engineering">Studies</a>
                     <a href="#capabilities">Expertise</a>
-                    <a href="#why">About</a>
+                    <a href="#why">Experience</a>
                     <a class="mobile-contact" href="#contact">Get in touch</a>
                 </nav>
                 <a class="btn dark head-contact" href="#contact">
@@ -83,12 +83,36 @@
                     </div>
                 </div>
             </section>
+            <section class="track-record" aria-labelledby="record-title">
+                <div class="wrap record-grid">
+                    <h2 id="record-title">
+                        <a href="#experience">
+                            Our principal engineer’s experience
+                            <svg class="arrow down" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
+                        </a>
+                    </h2>
+                    <ul>
+                        <li>
+                            <strong>20+</strong>
+                            <span>years in power systems</span>
+                        </li>
+                        <li>
+                            <strong>90+</strong>
+                            <span>power system projects supported</span>
+                        </li>
+                        <li>
+                            <strong>40</strong>
+                            <span>of these in the 5 MW class</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
             <section class="section services" id="services" aria-labelledby="services-title">
                 <div class="wrap">
                     <div class="eyebrow">Services</div>
                     <div class="services-head">
                         <h2 id="services-title">How we can help</h2>
-                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=4" download aria-label="Download our capability statement (PDF)">
+                        <a class="text-link download" href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=5" download aria-label="Download our capability statement (PDF)">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>
                             Capability statement
                             <span>PDF</span>
@@ -171,11 +195,11 @@
                                 <button class="close" type="button" aria-label="Close service details"></button>
                                 <div class="eyebrow">Large load connections</div>
                                 <h3 id="demand-title">How much demand can the site connect, and when?</h3>
-                                <p>We compare the load profile and planned expansion with network information to identify likely constraints and the studies needed to confirm supply.</p>
+                                <p>We compare staged demand with the available network capacity. For large inverter-based loads (LIBLs) such as data centres, we also assess how the load responds to a voltage disturbance and how it recovers.</p>
                                 <h4>What we can provide</h4>
                                 <ul>
                                     <li>An assessment of supply options and staged demand growth</li>
-                                    <li>A review of voltage, harmonics and network impact risks</li>
+                                    <li>An assessment of voltage, harmonics and load recovery after faults</li>
                                     <li>Options for managing constraints through staging or flexible demand</li>
                                 </ul>
                                 <p class="hint">Include the site, initial and ultimate demand in MW, expected load profile and target energisation date.</p>
@@ -253,6 +277,18 @@
                             <p>We review voltage changes, harmonics and network constraints under different operating conditions. We identify where a change in plant design or operating strategy warrants further study.</p>
                         </details>
                         <details>
+                            <summary>Microgrid controls, testing &amp; commissioning</summary>
+                            <p>We review controller behaviour during grid connection, islanding and reconnection. We help define factory acceptance tests (FAT), site acceptance tests (SAT) and commissioning checks for the controls and protection.</p>
+                        </details>
+                        <details>
+                            <summary>Operations &amp; incident investigation</summary>
+                            <p>We compare event records, measurements and plant models to explain unexpected trips, voltage swings and control interactions. We help operators decide what to change and how to test the change.</p>
+                        </details>
+                        <details>
+                            <summary>Large inverter-based loads (LIBLs)</summary>
+                            <p>For data centres and other large electronic loads, we review how uninterruptible power supplies, staged demand and load recovery affect the connection. We check how the proposed controls behave under different network strengths.</p>
+                        </details>
+                        <details>
                             <summary>Technical due diligence</summary>
                             <p>For acquisitions and investment decisions, we review connection agreements, study results and outstanding approvals. We distinguish risks that may change cost or timing from matters that can be addressed during design and commissioning.</p>
                         </details>
@@ -283,18 +319,82 @@
                 </div>
             </section>
             <section class="section about" id="why" aria-labelledby="about-title">
-                <div class="wrap split" id="about">
-                    <div>
+                <div class="wrap split" id="experience">
+                    <div class="background" id="about">
                         <div class="eyebrow">About EcoGrid</div>
-                        <h2 id="about-title">Independent advice, based in Melbourne.</h2>
-                    </div>
-                    <div>
-                        <p>EcoGrid Advisory is a specialist power system consultancy working across Australia’s National Electricity Market (NEM).</p>
-                        <p>We work with project developers, investors and engineering teams to assess connection risks and prepare for technical discussions with networks, AEMO and equipment suppliers.</p>
+                        <h2 id="about-title">From HVDC research to data centre connections</h2>
+                        <p>EcoGrid Advisory is a Melbourne-based power system consultancy. Our principal engineer has worked with network operators, equipment manufacturers (OEMs) and developers on planning, grid connections and day-to-day operating issues.</p>
+                        <p>That experience spans consulting, controller development, factory and site acceptance testing (FAT and SAT), commissioning and incident investigation.</p>
+                        <div class="distribution">
+                            <h3>Distribution connections</h3>
+                            <p>Across 40 solar, battery and hybrid projects in the 5 MW class, the work has included checking feeder capacity, assessing harmonics and coordinating protection on 11, 22 and 33 kV networks.</p>
+                        </div>
                         <a class="text-link" href="#contact">
                             Talk to EcoGrid
                             <svg class="arrow ne" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg>
                         </a>
+                    </div>
+                    <div class="career">
+                        <h3>Project experience</h3>
+                        <p>Selected work from our principal engineer’s career across research, industry and Australian electricity networks.</p>
+                        <ol class="timeline">
+                            <li>
+                                <span>2006</span>
+                                <div>
+                                    <h4>High-voltage direct current</h4>
+                                    <p>Compared converter technologies for high-voltage direct current (HVDC) transmission.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>2009</span>
+                                <div>
+                                    <h4>Small-signal stability</h4>
+                                    <p>Began researching how converter controls affect oscillations in weak AC networks.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>2015–16</span>
+                                <div>
+                                    <h4>Microgrid controls</h4>
+                                    <p>Developed a controller to coordinate batteries and manage transitions between grid-connected and islanded operation.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>2016 event</span>
+                                <div>
+                                    <h4>Wind farm incident investigation</h4>
+                                    <p>Led the investigation into how a wind farm responded during the South Australian blackout.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>2017–18</span>
+                                <div>
+                                    <h4>Wind farm commissioning</h4>
+                                    <p>Led grid commissioning for two stages of a South Australian wind farm and resolved a voltage control issue across three stages sharing one connection point.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>2019–24</span>
+                                <div>
+                                    <h4>Network planning and connections</h4>
+                                    <p>Assessed generation and storage connections, negotiated performance standards and checked plant models against commissioning tests.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>From 2025</span>
+                                <div>
+                                    <h4>Transmission connections</h4>
+                                    <p>Reviewed utility-scale battery and wind projects for system strength, fault ride-through and interactions between inverter controls.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span>Today</span>
+                                <div>
+                                    <h4>Large inverter-based loads (LIBLs)</h4>
+                                    <p>Current work examines how data centres respond to voltage dips, how quickly demand returns and how that recovery affects grid stability.</p>
+                                </div>
+                            </li>
+                        </ol>
                     </div>
                 </div>
             </section>

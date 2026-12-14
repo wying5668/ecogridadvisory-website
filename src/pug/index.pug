@@ -10,7 +10,7 @@ html(lang="en-AU")
         meta(name="theme-color" content="#082f3e")
         link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=4")
+        link(rel="stylesheet" href="css/styles.css?v=5")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
         meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
@@ -34,7 +34,7 @@ html(lang="en-AU")
                     a(href="#services") Services
                     a(href="#engineering") Studies
                     a(href="#capabilities") Expertise
-                    a(href="#why") About
+                    a(href="#why") Experience
                     a.mobile-contact(href="#contact") Get in touch
                 a.btn.dark.head-contact(href="#contact") Get in touch
                     +arrow('ne')
@@ -55,12 +55,28 @@ html(lang="en-AU")
                             +arrow('ne')
                         a.text-link(href="#services") Explore services
                             +arrow('down')
+            section.track-record(aria-labelledby="record-title")
+                .wrap.record-grid
+                    h2#record-title
+                        a(href="#experience")
+                            | Our principal engineer’s experience
+                            +arrow('down')
+                    ul
+                        li
+                            strong 20+
+                            span years in power systems
+                        li
+                            strong 90+
+                            span power system projects supported
+                        li
+                            strong 40
+                            span of these in the 5 MW class
             section.section.services#services(aria-labelledby="services-title")
                 .wrap
                     .eyebrow Services
                     .services-head
                         h2#services-title How we can help
-                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=4" download aria-label="Download our capability statement (PDF)")
+                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=5" download aria-label="Download our capability statement (PDF)")
                             svg(width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
                                 path(d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4")
                             | Capability statement
@@ -122,15 +138,61 @@ html(lang="en-AU")
                                 h3= step[0]
                                 p= step[1]
             section.section.about#why(aria-labelledby="about-title")
-                .wrap.split#about
-                    div
+                .wrap.split#experience
+                    .background#about
                         .eyebrow About EcoGrid
-                        h2#about-title Independent advice, based in Melbourne.
-                    div
-                        p EcoGrid Advisory is a specialist power system consultancy working across Australia’s National Electricity Market (NEM).
-                        p We work with project developers, investors and engineering teams to assess connection risks and prepare for technical discussions with networks, AEMO and equipment suppliers.
+                        h2#about-title From HVDC research to data centre connections
+                        p EcoGrid Advisory is a Melbourne-based power system consultancy. Our principal engineer has worked with network operators, equipment manufacturers (OEMs) and developers on planning, grid connections and day-to-day operating issues.
+                        p That experience spans consulting, controller development, factory and site acceptance testing (FAT and SAT), commissioning and incident investigation.
+                        .distribution
+                            h3 Distribution connections
+                            p Across 40 solar, battery and hybrid projects in the 5 MW class, the work has included checking feeder capacity, assessing harmonics and coordinating protection on 11, 22 and 33 kV networks.
                         a.text-link(href="#contact") Talk to EcoGrid
                             +arrow('ne')
+                    .career
+                        h3 Project experience
+                        p Selected work from our principal engineer’s career across research, industry and Australian electricity networks.
+                        ol.timeline
+                            li
+                                span 2006
+                                div
+                                    h4 High-voltage direct current
+                                    p Compared converter technologies for high-voltage direct current (HVDC) transmission.
+                            li
+                                span 2009
+                                div
+                                    h4 Small-signal stability
+                                    p Began researching how converter controls affect oscillations in weak AC networks.
+                            li
+                                span 2015–16
+                                div
+                                    h4 Microgrid controls
+                                    p Developed a controller to coordinate batteries and manage transitions between grid-connected and islanded operation.
+                            li
+                                span 2016 event
+                                div
+                                    h4 Wind farm incident investigation
+                                    p Led the investigation into how a wind farm responded during the South Australian blackout.
+                            li
+                                span 2017–18
+                                div
+                                    h4 Wind farm commissioning
+                                    p Led grid commissioning for two stages of a South Australian wind farm and resolved a voltage control issue across three stages sharing one connection point.
+                            li
+                                span 2019–24
+                                div
+                                    h4 Network planning and connections
+                                    p Assessed generation and storage connections, negotiated performance standards and checked plant models against commissioning tests.
+                            li
+                                span From 2025
+                                div
+                                    h4 Transmission connections
+                                    p Reviewed utility-scale battery and wind projects for system strength, fault ride-through and interactions between inverter controls.
+                            li
+                                span Today
+                                div
+                                    h4 Large inverter-based loads (LIBLs)
+                                    p Current work examines how data centres respond to voltage dips, how quickly demand returns and how that recovery affects grid stability.
             section.section.contact#contact(aria-labelledby="contact-title")
                 .wrap.split
                     div

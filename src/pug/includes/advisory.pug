@@ -28,10 +28,10 @@
             key: 'demand', title: 'Large load connections',
             summary: 'Plan how to connect data centres, hydrogen production and industrial loads as demand grows.',
             question: 'How much demand can the site connect, and when?',
-            detail: 'We compare the load profile and planned expansion with network information to identify likely constraints and the studies needed to confirm supply.',
+            detail: 'We compare staged demand with the available network capacity. For large inverter-based loads (LIBLs) such as data centres, we also assess how the load responds to a voltage disturbance and how it recovers.',
             outputs: [
                 'An assessment of supply options and staged demand growth',
-                'A review of voltage, harmonics and network impact risks',
+                'An assessment of voltage, harmonics and load recovery after faults',
                 'Options for managing constraints through staging or flexible demand'
             ],
             request: 'Include the site, initial and ultimate demand in MW, expected load profile and target energisation date.'
@@ -42,6 +42,9 @@
         ['System strength & stability', 'We assess the network conditions that matter for inverter performance, including weak grid conditions, fault recovery and interactions between nearby plants. We help compare mitigation options and specify the studies needed to test them.'],
         ['Power system models & EMT studies', 'We review PSCAD, PSS®E and PowerFactory models and compare RMS and electromagnetic transient (EMT) study results. We check whether the models support the proposed operating limits and flag differences for the equipment supplier.'],
         ['Power quality & network impact', 'We review voltage changes, harmonics and network constraints under different operating conditions. We identify where a change in plant design or operating strategy warrants further study.'],
+        ['Microgrid controls, testing & commissioning', 'We review controller behaviour during grid connection, islanding and reconnection. We help define factory acceptance tests (FAT), site acceptance tests (SAT) and commissioning checks for the controls and protection.'],
+        ['Operations & incident investigation', 'We compare event records, measurements and plant models to explain unexpected trips, voltage swings and control interactions. We help operators decide what to change and how to test the change.'],
+        ['Large inverter-based loads (LIBLs)', 'For data centres and other large electronic loads, we review how uninterruptible power supplies, staged demand and load recovery affect the connection. We check how the proposed controls behave under different network strengths.'],
         ['Technical due diligence', 'For acquisitions and investment decisions, we review connection agreements, study results and outstanding approvals. We distinguish risks that may change cost or timing from matters that can be addressed during design and commissioning.']
     ];
     const processSteps = [

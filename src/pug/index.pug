@@ -6,11 +6,11 @@ html(lang="en-AU")
         meta(charset="utf-8")
         meta(name="viewport" content="width=device-width, initial-scale=1")
         title EcoGrid Advisory | Grid Connection & Power System Advice
-        meta(name="description" content="Grid connection point selection, transmission planning, power system studies, protection, commissioning and R2 model validation across Australia’s NEM.")
+        meta(name="description" content="Connection point selection, BESS concept design, transmission planning, power system studies, protection and R2 model validation across Australia’s NEM.")
         meta(name="theme-color" content="#082f3e")
         link(rel="canonical" href="https://www.ecogridadvisory.com.au/")
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=9")
+        link(rel="stylesheet" href="css/styles.css?v=10")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
         meta(property="og:title" content="Grid connection & power system advice | EcoGrid Advisory")
@@ -84,7 +84,7 @@ html(lang="en-AU")
                     .eyebrow Services
                     .services-head
                         h2#services-title How we can help
-                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=10" download aria-label="Download our capability statement (PDF)")
+                        a.text-link.download(href="assets/site/EcoGrid-Advisory-Capability-Statement.pdf?v=11" download aria-label="Download our capability statement (PDF)")
                             svg(width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true")
                                 path(d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4")
                             | Capability statement
@@ -109,9 +109,11 @@ html(lang="en-AU")
                                     ul
                                         each output in item.outputs
                                             li= output
-                                    a.text-link.study-more(href=item.study+'.html')
-                                        = studyByKey[item.study].title
-                                        +arrow()
+                                    .service-links
+                                        each key in [item.study, item.additionalStudy].filter(Boolean)
+                                            a.text-link.study-more(href=key+'.html')
+                                                = studyByKey[key].title
+                                                +arrow()
                                     p.hint= item.request
                                     a.btn.dark.choose(href="#contact" data-topic=item.title) Discuss your project
                                         +arrow('ne')
@@ -134,7 +136,7 @@ html(lang="en-AU")
                             .study-directory
                                 each key in group.keys
                                     - const item = studyByKey[key]
-                                    a.study-link(href=item.key+'.html')
+                                    a.study-link(href=item.key+'.html' class=item.inputs && 'study-package')
                                         +studyIcon(item)
                                         div
                                             h4= item.title
@@ -260,6 +262,7 @@ html(lang="en-AU")
                             option(value="") Select a stage (optional)
                             option Site selection or feasibility
                             option Network planning or augmentation
+                            option Concept design
                             option Connection enquiry
                             option Application or GPS negotiation
                             option Design or model submission

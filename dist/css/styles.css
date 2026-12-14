@@ -1525,6 +1525,11 @@ footer .brand {
   padding-block: clamp(55px, 6vw, 90px);
 }
 
+.service-links {
+  display: grid;
+  justify-items: start;
+}
+
 .study-more {
   line-height: 1.4;
   margin-top: 6px;
@@ -1603,6 +1608,50 @@ footer .brand {
   margin-top: 3px;
 }
 
+.study-link.study-package {
+  grid-column: 1/-1;
+  background: #e0f3ee;
+  border: 1px solid #c5e6dd;
+  border-radius: 10px;
+  padding: clamp(16px, 2vw, 26px);
+  margin-block: 6px 14px;
+  align-items: center;
+}
+
+.study-package .arrow {
+  margin-top: 0;
+}
+
+.study-package p {
+  max-width: 78ch;
+}
+
+.study-content aside .enquiry-heading {
+  border-top: 1px solid #bdcfd1;
+  margin-top: 23px;
+  padding-top: 22px;
+}
+
+@media (max-width: 680px) {
+  .study-link.study-package {
+    align-items: start;
+  }
+  .study-package div {
+    display: contents;
+  }
+  .study-package h4 {
+    align-self: center;
+  }
+  .study-package p {
+    grid-column: 1/-1;
+    grid-row: 2;
+    margin: 0;
+  }
+  .study-package .arrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
 .study .bar {
   min-height: var(--header);
 }

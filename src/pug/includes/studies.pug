@@ -1,6 +1,6 @@
 -
     const studyGroups = [
-        { key: 'planning', title: 'Connection & network planning', keys: ['connection-point-selection', 'transmission-planning', 'network-impact', 'protection-coordination'] },
+        { key: 'planning', title: 'Connection & network planning', keys: ['connection-point-selection', 'transmission-planning', 'network-impact', 'protection-coordination', 'bess-concept-design'] },
         { key: 'performance', title: 'Plant performance & modelling', keys: ['harmonic-analysis', 'small-signal-modelling', 'transformer-energisation', 'power-system-modelling'] },
         { key: 'commissioning', title: 'Commissioning & technical review', keys: ['hold-point-testing-r2-validation', 'technical-review'] }
     ];
@@ -20,7 +20,7 @@
             ],
             outputs: ['A map and shortlist of candidate connection points', 'An options table showing constraints, indicative works and staging risks', 'A preferred option and questions for the network enquiry'],
             request: 'Share the site or search area, target import and export in MW, timing and any connection points you are already considering.',
-            related: ['network-impact', 'transmission-planning', 'harmonic-analysis']
+            related: ['bess-concept-design', 'network-impact', 'transmission-planning']
         },
         {
             key: 'transmission-planning',
@@ -176,6 +176,25 @@
             outputs: ['A prioritised technical review and study scope', 'A comment-response register with evidence and responsibilities', 'Targeted report, settings table and schematic updates within the agreed scope'],
             request: 'Include the project stage, document types, review deadline and the main questions raised by the network or your project team.',
             related: ['hold-point-testing-r2-validation', 'protection-coordination', 'power-system-modelling']
+        },
+        {
+            key: 'bess-concept-design',
+            title: 'BESS concept design package',
+            topic: 'BESS concept design',
+            icon: 'M3 3h18v18H3zM3 15h9V3M8 15v6M12 9h9M16 13v4m-2-2h4M6 7h3m-3 3h3',
+            intro: 'Concept drawings and a desktop site review for battery energy storage system (BESS) development and grid connection studies.',
+            question: 'What does the package include?',
+            answer: 'We show how the selected battery and inverter equipment fits on the site and connects to the grid. The four deliverables use the same equipment ratings, dimensions and site assumptions.',
+            items: [
+                ['Concept single line diagram (SLD)', 'The SLD shows the high-voltage (HV) connection, major equipment ratings and indicative metering and protection arrangements. It gives the study team indicative cable types, sizes and lengths for the proposed circuits.'],
+                ['Concept site general layout', 'The layout shows the proposed positions of the BESS containers, inverters or power conversion systems (PCS), transformers, switchgear and associated electrical infrastructure.'],
+                ['Concept equipment elevations', 'We use dimensions from the original equipment manufacturer (OEM) to show the inverter station, BESS containers and switchgear cabinets in elevation.'],
+                ['Desktop site and land constraints review', 'We check site records for access restrictions, easements, planning constraints and available space. The review identifies where these constraints affect equipment placement and access.']
+            ],
+            inputs: ['Selected BESS container and inverter/PCS models', 'Equipment dimensions for the concept layout and elevations', 'Key electrical parameters for the selected equipment'],
+            scope: 'This package is for development and grid connection studies only. Detailed design is outside the scope, including protection design and coordination, detailed cable design, and civil and structural design. The package also excludes geotechnical investigations, cadastral or site surveys, issued-for-construction (IFC) documents and other construction documentation.',
+            request: 'Tell us the site location, power (MW), storage capacity (MWh) and connection voltage. Let us know which equipment data and site records you have.',
+            related: ['connection-point-selection', 'network-impact', 'transformer-energisation']
         }
     ];
     const studyByKey = Object.fromEntries(studies.map(item => [item.key, item]));

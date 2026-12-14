@@ -10,7 +10,7 @@ html(lang="en-AU")
         meta(name="description" content=study.intro)
         link(rel="canonical" href=canonical)
         link(rel="icon" href="assets/site/mark.svg?v=3" type="image/svg+xml")
-        link(rel="stylesheet" href="css/styles.css?v=9")
+        link(rel="stylesheet" href="css/styles.css?v=10")
         meta(name="theme-color" content="#082f3e")
         meta(property="og:site_name" content="EcoGrid Advisory")
         meta(property="og:locale" content="en_AU")
@@ -29,7 +29,8 @@ html(lang="en-AU")
                 a.text-link.back(href="index.html#engineering")
                     +arrow("west")
                     | All studies
-                a.btn.dark.study-contact(href=contact) Discuss a study
+                a.btn.dark.study-contact(href=contact)
+                    = study.inputs ? 'Discuss your site' : 'Discuss a study'
                     +arrow("ne")
         main#main
             .study-hero
@@ -53,13 +54,24 @@ html(lang="en-AU")
                                 p= item[1]
                 aside
                     +studyIcon(study)
-                    h2 Typical deliverables
-                    ul
-                        each output in study.outputs
-                            li= output
-                    h3 To scope your study
-                    p= study.request
-                    a.btn.dark(href=contact) Discuss this study
+                    if study.inputs
+                        h2 Client and OEM inputs
+                        p We base the concept on three inputs provided by the client or OEM.
+                        ul
+                            each input in study.inputs
+                                li= input
+                        h3 Scope limits
+                        p= study.scope
+                        h3.enquiry-heading To discuss your site
+                    else
+                        h2 Typical deliverables
+                        ul
+                            each output in study.outputs
+                                li= output
+                        h3 To scope your study
+                    p.enquiry-guide= study.request
+                    a.btn.dark(href=contact)
+                        = study.inputs ? 'Discuss your site' : 'Discuss this study'
                         +arrow("ne")
                     a.mail(href='mailto:'+email)= email
             .related
